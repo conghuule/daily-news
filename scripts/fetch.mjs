@@ -12,7 +12,15 @@ const parser = new Parser({
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 const TARGET_COUNT = 50;
 const GEMINI_TIMEOUT_MS = 45000;
-const GEMINI_ATTEMPTS = 2;
+// Model miễn phí, xếp từ cao xuống thấp; thinking = mức suy nghĩ thấp nhất model hỗ trợ
+const GEMINI_MODELS = [
+  { id: "gemini-helium", thinking: "minimal" },
+  { id: "gemini-4-hydrogen", thinking: "low" },
+  { id: "gemini-3.8-flash", thinking: "low" },
+  { id: "gemini-3.6-flash", thinking: "minimal" },
+  { id: "gemini-3.5-flash-lite", thinking: "minimal" },
+  { id: "gemini-3.1-flash-lite", thinking: "minimal" }
+];
 // Ép Gemini trả đúng cấu trúc, tránh JSON sai cú pháp
 const SUMMARY_SCHEMA = {
   type: "ARRAY",
@@ -94,35 +102,60 @@ async function fetchRegion(feeds, region) {
   return items.slice(0, TARGET_COUNT);
 }
 
-// Gọi Gemini có giới hạn thời gian; lỗi hoặc quá hạn thì thử lại trước khi báo lỗi
-async function callGemini(prompt) {
-  for (let attempt = 1; ; attempt++) {
-    try {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${GEMINI_API_KEY}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS),
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: {
-              responseMimeType: "application/json",
-              responseSchema: SUMMARY_SCHEMA,
-              thinkingConfig: { thinkingLevel: "minimal" }
-            }
-          })
+async function callModel(model, prompt, count) {
+  const res = await fetch(
+    `https://generativelanguage.googleapis.com/v1beta/models/${model.id}:generateContent?key=${GEMINI_API_KEY}`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS),
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: "application/json",
+          responseSchema: SUMMARY_SCHEMA,
+          thinkingConfig: { thinkingLevel: model.thinking }
         }
-      );
-      const json = await res.json();
-      if (!res.ok) throw new Error(`Gemini ${res.status}: ${json.error?.message}`);
-      return JSON.parse(json.candidates?.[0]?.content?.parts?.[0]?.text || "[]");
+      })
+    }
+  );
+  const json = await res.json();
+  if (!res.ok) throw new Error(`${res.status} ${json.error?.message}`);
+
+  let parsed;
+  try {
+    parsed = JSON.parse(json.candidates?.[0]?.content?.parts?.[0]?.text || "[]");
+  } catch {
+    parsed = [];
+  }
+  const done = new Set(parsed.filter(p => p.bullets?.length).map(p => p.idx));
+  if (done.size < count) {
+    // Lỗi riêng của lô này, model vẫn dùng được cho lô sau
+    throw Object.assign(new Error(`chỉ có ${done.size}/${count} tóm tắt hợp lệ`), { badOutput: true });
+  }
+  return parsed;
+}
+
+// Model hết quota, quá tải hoặc quá hạn sẽ bị bỏ qua trong phần còn lại của lượt chạy
+const skippedModels = new Set();
+
+// Thử lần lượt từ model cao nhất, lỗi thì chuyển xuống model thấp hơn
+async function callGemini(prompt, count) {
+  const last = GEMINI_MODELS.at(-1);
+  for (const model of GEMINI_MODELS) {
+    if (skippedModels.has(model.id)) continue;
+    try {
+      const parsed = await callModel(model, prompt, count);
+      console.log(`Tóm tắt ${count} bài bằng ${model.id}`);
+      return parsed;
     } catch (err) {
-      if (attempt >= GEMINI_ATTEMPTS) throw err;
-      console.warn(`Gemini lỗi lần ${attempt}, thử lại:`, err.message);
-      await new Promise(r => setTimeout(r, 5000));
+      // Key sai thì model nào cũng lỗi, dừng luôn
+      if (err.message.includes("API key not valid")) throw err;
+      console.warn(`${model.id} lỗi: ${err.message.split("\n")[0]}`);
+      if (!err.badOutput && model !== last) skippedModels.add(model.id);
     }
   }
+  throw new Error("Tất cả model Gemini đều lỗi");
 }
 
 // Tóm tắt theo lô (batch) 10 bài/lần để tránh rate limit
@@ -152,7 +185,7 @@ Trả về JSON array dạng: [{"idx": 0, "bullets": ["ý 1", "ý 2"]}, ...]. Kh
 Dữ liệu: ${JSON.stringify(promptPayload)}`;
 
   try {
-    const parsed = await callGemini(prompt);
+    const parsed = await callGemini(prompt, articles.length);
 
     return articles.map((a, idx) => {
       const found = parsed.find(p => p.idx === idx);
