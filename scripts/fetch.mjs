@@ -4,6 +4,7 @@ import crypto from "crypto";
 import Parser from "rss-parser";
 import { fetchPreviewImage, findEntryImage } from "./article-image.mjs";
 import { parsePublishTime } from "./publish-date.mjs";
+import { pickBalanced } from "./source-balance.mjs";
 
 const REQUEST_HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -24,6 +25,7 @@ const parser = new Parser({
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || "";
 const TARGET_COUNT = 50;
+const VN_MAX_PER_SOURCE = 20;
 const GEMINI_TIMEOUT_MS = 45000;
 // Model miễn phí, xếp từ cao xuống thấp; thinking = mức suy nghĩ thấp nhất model hỗ trợ
 const GEMINI_MODELS = [
@@ -326,7 +328,7 @@ async function main() {
     fetchRegion(WORLD_FEEDS, "world"),
     fetchRegion(TECH_FEEDS, "tech")
   ]);
-  const vnRaw = vnAll.slice(0, TARGET_COUNT);
+  const vnRaw = pickBalanced(vnAll, TARGET_COUNT, VN_MAX_PER_SOURCE);
   const worldRaw = worldAll.slice(0, TARGET_COUNT);
 
   console.log(`Đã lấy: ${vnRaw.length} VN, ${worldRaw.length} Thế giới, ${techAll.length} Công nghệ. Đang tóm tắt...`);
