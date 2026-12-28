@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "fetch": "node scripts/fetch.mjs",
-    "test": "node --test scripts/article-image.test.mjs"
+    "test": "node --test scripts/article-image.test.mjs scripts/publish-date.test.mjs"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"

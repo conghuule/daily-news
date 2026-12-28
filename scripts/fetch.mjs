@@ -3,6 +3,7 @@ import path from "path";
 import crypto from "crypto";
 import Parser from "rss-parser";
 import { fetchPreviewImage, findEntryImage } from "./article-image.mjs";
+import { parsePublishTime } from "./publish-date.mjs";
 
 const REQUEST_HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -121,8 +122,7 @@ async function fetchRegion(feeds, region) {
       if (!url || seenUrls.has(url)) continue;
       seenUrls.add(url);
 
-      const parsedDate = new Date(entry.isoDate || entry.pubDate || Date.now());
-      const pubDate = Number.isNaN(parsedDate.getTime()) ? new Date() : parsedDate;
+      const pubDate = new Date(parsePublishTime(entry.pubDate || entry.isoDate, Date.now()));
       items.push({
         id: `${region}-${crypto.createHash("sha1").update(url).digest("hex").slice(0, 12)}`,
         region,
