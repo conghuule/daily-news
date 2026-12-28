@@ -10,3 +10,8 @@
    - Source: `Deploy from a branch`
    - Branch: `main` / `(root)`
    - Nhấn **Save** và mở link GitHub Pages trên iPhone.
+
+## Nội dung
+- **Việt Nam / Thế giới:** mỗi mục 50 tin mới nhất, lọc được theo chủ đề.
+- **Công nghệ:** AI chấm điểm các bài công nghệ quốc tế trong 24h, giữ bài từ 6/10 điểm trở lên, điểm cao xếp trước.
+- Nguồn báo, chủ đề, ngưỡng điểm và danh sách model Gemini chỉnh ở đầu file `scripts/fetch.mjs`.

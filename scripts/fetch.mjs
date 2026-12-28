@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import crypto from "crypto";
 import Parser from "rss-parser";
 
 const parser = new Parser({
@@ -22,17 +23,12 @@ const GEMINI_MODELS = [
   { id: "gemini-3.1-flash-lite", thinking: "minimal" }
 ];
 // Ép Gemini trả đúng cấu trúc, tránh JSON sai cú pháp
-const SUMMARY_SCHEMA = {
-  type: "ARRAY",
-  items: {
-    type: "OBJECT",
-    properties: {
-      idx: { type: "INTEGER" },
-      bullets: { type: "ARRAY", items: { type: "STRING" } }
-    },
-    required: ["idx", "bullets"]
-  }
-};
+function listSchema(properties) {
+  return {
+    type: "ARRAY",
+    items: { type: "OBJECT", properties, required: Object.keys(properties) }
+  };
+}
 
 // Gộp nhiều chuyên mục RSS để đảm bảo đủ >= 50 bài mới trong 24h qua
 const VN_FEEDS = [
@@ -47,11 +43,44 @@ const VN_FEEDS = [
 
 const WORLD_FEEDS = [
   { source: "BBC News", url: "https://feeds.bbci.co.uk/news/world/rss.xml" },
-  { source: "BBC News", url: "https://feeds.bbci.co.uk/news/technology/rss.xml" },
+  { source: "BBC News", url: "https://feeds.bbci.co.uk/news/business/rss.xml" },
+  { source: "BBC News", url: "https://feeds.bbci.co.uk/news/health/rss.xml" },
+  { source: "BBC News", url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
   { source: "The Guardian", url: "https://www.theguardian.com/world/rss" },
   { source: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml" },
-  { source: "TechCrunch", url: "https://techcrunch.com/feed/" }
+  { source: "NY Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+  { source: "NPR", url: "https://feeds.npr.org/1004/rss.xml" },
+  { source: "Sky News", url: "https://feeds.skynews.com/feeds/rss/world.xml" },
+  { source: "DW", url: "https://rss.dw.com/rdf/rss-en-world" }
 ];
+
+// Nguồn riêng cho mục Công nghệ thế giới
+const TECH_FEEDS = [
+  { source: "TechCrunch", url: "https://techcrunch.com/feed/" },
+  { source: "The Verge", url: "https://www.theverge.com/rss/index.xml" },
+  { source: "Ars Technica", url: "https://feeds.arstechnica.com/arstechnica/index" },
+  { source: "Wired", url: "https://www.wired.com/feed/rss" },
+  { source: "MIT Tech Review", url: "https://www.technologyreview.com/feed/" },
+  { source: "IEEE Spectrum", url: "https://spectrum.ieee.org/feeds/feed.rss" },
+  { source: "BBC News", url: "https://feeds.bbci.co.uk/news/technology/rss.xml" },
+  { source: "NY Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml" },
+  { source: "CNBC", url: "https://www.cnbc.com/id/19854910/device/rss/rss.html" },
+  { source: "9to5Mac", url: "https://9to5mac.com/feed/" }
+];
+
+const NEWS_TOPICS = [
+  "Chính trị - Quân sự", "Kinh tế", "Xã hội", "Pháp luật", "Khoa học - Công nghệ",
+  "Sức khỏe", "Giáo dục", "Thể thao", "Giải trí", "Đời sống"
+];
+const TECH_TOPICS = ["AI", "Thiết bị", "Phần mềm - Internet", "Bảo mật", "Doanh nghiệp", "Khoa học"];
+const TOPICS = { vn: NEWS_TOPICS, world: NEWS_TOPICS, tech: TECH_TOPICS };
+const OTHER_TOPIC = "Khác";
+
+const TECH_WINDOW_MS = 24 * 60 * 60 * 1000;
+const TECH_MIN_CANDIDATES = 15; // ngày ít tin thì lấy thêm bài cũ hơn 24h cho đủ
+const TECH_MAX_CANDIDATES = 100;
+const TECH_MIN_SCORE = 6; // bài từ điểm này trở lên được coi là hay
+const TECH_FALLBACK_COUNT = 20; // số bài mới nhất hiển thị khi AI không chấm được
 
 function stripHtml(text = "") {
   return text.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
@@ -64,45 +93,47 @@ function getTodayStr() {
 }
 
 async function fetchRegion(feeds, region) {
+  const results = await Promise.all(
+    feeds.map(feed =>
+      parser.parseURL(feed.url).catch(err => {
+        console.warn(`Bỏ qua nguồn lỗi ${feed.url}:`, err.message);
+        return { items: [] };
+      })
+    )
+  );
+
   const seenUrls = new Set();
   const items = [];
+  results.forEach((data, i) => {
+    for (const entry of data.items || []) {
+      const url = (entry.link || "").trim();
+      if (!url || seenUrls.has(url)) continue;
+      seenUrls.add(url);
 
-  for (const feed of feeds) {
-    try {
-      const data = await parser.parseURL(feed.url);
-      for (const entry of data.items || []) {
-        const url = (entry.link || "").trim();
-        if (!url || seenUrls.has(url)) continue;
-        seenUrls.add(url);
-
-        const pubDate = entry.pubDate ? new Date(entry.pubDate) : new Date();
-        items.push({
-          id: `${region}-${Buffer.from(url).toString("base64url").slice(-12)}`,
-          region,
-          source: feed.source,
-          title: stripHtml(entry.title),
-          rawDesc: stripHtml(entry.contentSnippet || entry.content || ""),
-          url,
-          pubTime: pubDate.getTime(),
-          time: pubDate.toLocaleTimeString("vi-VN", {
-            hour: "2-digit",
-            minute: "2-digit",
-            timeZone: "Asia/Ho_Chi_Minh"
-          }),
-          summary: []
-        });
-      }
-    } catch (err) {
-      console.warn(`Bỏ qua nguồn lỗi ${feed.url}:`, err.message);
+      const parsedDate = new Date(entry.isoDate || entry.pubDate || Date.now());
+      const pubDate = Number.isNaN(parsedDate.getTime()) ? new Date() : parsedDate;
+      items.push({
+        id: `${region}-${crypto.createHash("sha1").update(url).digest("hex").slice(0, 12)}`,
+        region,
+        source: feeds[i].source,
+        title: stripHtml(entry.title),
+        rawDesc: stripHtml(entry.contentSnippet || entry.content || ""),
+        url,
+        pubTime: pubDate.getTime(),
+        time: pubDate.toLocaleTimeString("vi-VN", {
+          hour: "2-digit",
+          minute: "2-digit",
+          timeZone: "Asia/Ho_Chi_Minh"
+        })
+      });
     }
-  }
+  });
 
-  // Sắp xếp mới nhất lên đầu và cắt đúng 50 bài
-  items.sort((a, b) => b.pubTime - a.pubTime);
-  return items.slice(0, TARGET_COUNT);
+  // Mới nhất lên đầu
+  return items.sort((a, b) => b.pubTime - a.pubTime);
 }
 
-async function callModel(model, prompt, count) {
+async function callModel(model, prompt, schema, isValid, count) {
   const res = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/${model.id}:generateContent?key=${GEMINI_API_KEY}`,
     {
@@ -113,7 +144,7 @@ async function callModel(model, prompt, count) {
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: {
           responseMimeType: "application/json",
-          responseSchema: SUMMARY_SCHEMA,
+          responseSchema: schema,
           thinkingConfig: { thinkingLevel: model.thinking }
         }
       })
@@ -128,10 +159,10 @@ async function callModel(model, prompt, count) {
   } catch {
     parsed = [];
   }
-  const done = new Set(parsed.filter(p => p.bullets?.length).map(p => p.idx));
+  const done = new Set(parsed.filter(isValid).map(p => p.idx));
   if (done.size < count) {
     // Lỗi riêng của lô này, model vẫn dùng được cho lô sau
-    throw Object.assign(new Error(`chỉ có ${done.size}/${count} tóm tắt hợp lệ`), { badOutput: true });
+    throw Object.assign(new Error(`chỉ có ${done.size}/${count} kết quả hợp lệ`), { badOutput: true });
   }
   return parsed;
 }
@@ -140,13 +171,13 @@ async function callModel(model, prompt, count) {
 const skippedModels = new Set();
 
 // Thử lần lượt từ model cao nhất, lỗi thì chuyển xuống model thấp hơn
-async function callGemini(prompt, count) {
+async function callGemini(label, prompt, schema, isValid, count) {
   const last = GEMINI_MODELS.at(-1);
   for (const model of GEMINI_MODELS) {
     if (skippedModels.has(model.id)) continue;
     try {
-      const parsed = await callModel(model, prompt, count);
-      console.log(`Tóm tắt ${count} bài bằng ${model.id}`);
+      const parsed = await callModel(model, prompt, schema, isValid, count);
+      console.log(`${label} ${count} bài bằng ${model.id}`);
       return parsed;
     } catch (err) {
       // Key sai thì model nào cũng lỗi, dừng luôn
@@ -158,58 +189,84 @@ async function callGemini(prompt, count) {
   throw new Error("Tất cả model Gemini đều lỗi");
 }
 
-// Tóm tắt theo lô (batch) 10 bài/lần để tránh rate limit
-async function summarizeBatch(articles) {
-  if (!GEMINI_API_KEY) {
-    return articles.map(a => ({
-      id: a.id,
-      region: a.region,
-      source: a.source,
-      time: a.time,
-      title: a.title,
-      summary: a.rawDesc
-        ? [a.rawDesc.slice(0, 180) + (a.rawDesc.length > 180 ? "..." : "")]
-        : ["Xem chi tiết tại bài gốc."],
-      url: a.url
-    }));
-  }
-
-  const promptPayload = articles.map((a, idx) => ({
-    idx,
+function toArticle(a, ai) {
+  const desc = a.rawDesc.length > 180 ? `${a.rawDesc.slice(0, 180)}...` : a.rawDesc;
+  return {
+    id: a.id,
+    region: a.region,
+    source: a.source,
+    time: a.time,
     title: a.title,
-    desc: a.rawDesc.slice(0, 300)
-  }));
+    topic: ai?.topic || OTHER_TOPIC,
+    ...(a.score ? { score: a.score } : {}),
+    summary: ai?.bullets || [desc || "Xem chi tiết tại bài gốc."],
+    url: a.url
+  };
+}
 
-  const prompt = `Tóm tắt mỗi bài báo sau thành đúng 2 ý chính cực ngắn gọn bằng tiếng Việt (giữ số liệu quan trọng nếu có).
-Trả về JSON array dạng: [{"idx": 0, "bullets": ["ý 1", "ý 2"]}, ...]. Không thêm markdown.
-Dữ liệu: ${JSON.stringify(promptPayload)}`;
+// Tóm tắt và gắn chủ đề theo lô (batch) 10 bài/lần để tránh rate limit
+async function summarizeBatch(articles) {
+  if (!GEMINI_API_KEY) return articles.map(a => toArticle(a));
+
+  const topics = TOPICS[articles[0].region];
+  const payload = articles.map((a, idx) => ({ idx, title: a.title, desc: a.rawDesc.slice(0, 300) }));
+  const prompt = `Với mỗi bài báo sau:
+- bullets: tóm tắt thành đúng 2 ý chính cực ngắn gọn bằng tiếng Việt, chỉ dùng thông tin có trong dữ liệu, giữ số liệu quan trọng nếu có.
+- topic: chọn đúng 1 chủ đề phù hợp nhất trong danh sách: ${topics.join(", ")}.
+Trả về đủ ${articles.length} bài, giữ nguyên idx.
+Dữ liệu: ${JSON.stringify(payload)}`;
+  const schema = listSchema({
+    idx: { type: "INTEGER" },
+    topic: { type: "STRING", enum: topics },
+    bullets: { type: "ARRAY", items: { type: "STRING" } }
+  });
 
   try {
-    const parsed = await callGemini(prompt, articles.length);
-
-    return articles.map((a, idx) => {
-      const found = parsed.find(p => p.idx === idx);
-      return {
-        id: a.id,
-        region: a.region,
-        source: a.source,
-        time: a.time,
-        title: a.title,
-        summary: found?.bullets?.length ? found.bullets : [a.rawDesc.slice(0, 160)],
-        url: a.url
-      };
-    });
+    const parsed = await callGemini(
+      "Tóm tắt", prompt, schema,
+      p => p.bullets?.length && topics.includes(p.topic),
+      articles.length
+    );
+    return articles.map((a, idx) => toArticle(a, parsed.find(p => p.idx === idx)));
   } catch (err) {
     console.warn("Lỗi gọi AI, dùng fallback:", err.message);
-    return articles.map(a => ({
-      id: a.id,
-      region: a.region,
-      source: a.source,
-      time: a.time,
-      title: a.title,
-      summary: [a.rawDesc.slice(0, 160) || "Xem chi tiết tại bài gốc."],
-      url: a.url
-    }));
+    return articles.map(a => toArticle(a));
+  }
+}
+
+// Chấm điểm toàn bộ bài công nghệ trong 24h và giữ lại các bài hay, điểm cao xếp trước
+async function pickBestTech(items) {
+  const recent = items.filter(a => Date.now() - a.pubTime <= TECH_WINDOW_MS);
+  const candidates = (recent.length >= TECH_MIN_CANDIDATES ? recent : items.slice(0, TECH_MIN_CANDIDATES))
+    .slice(0, TECH_MAX_CANDIDATES);
+  const newest = candidates.slice(0, TECH_FALLBACK_COUNT);
+  if (!GEMINI_API_KEY || !candidates.length) return newest;
+
+  const payload = candidates.map((a, idx) => ({
+    idx, source: a.source, title: a.title, desc: a.rawDesc.slice(0, 200)
+  }));
+  const prompt = `Bạn là biên tập viên công nghệ. Chấm điểm score từ 1 đến 10 cho từng bài theo mức độ quan trọng, mới mẻ và đáng đọc với người quan tâm công nghệ.
+- 8-10: tin lớn, ảnh hưởng rộng hoặc phân tích sâu. 6-7: đáng đọc. 1-5: bình thường.
+- Khuyến mãi, mã giảm giá, gợi ý mua sắm, đánh giá sản phẩm nhỏ lẻ hoặc bài không liên quan công nghệ: tối đa 3.
+- Nhiều bài về cùng một sự kiện: chỉ chấm cao bài tốt nhất, các bài còn lại cho 1.
+Trả về đủ ${candidates.length} bài, giữ nguyên idx.
+Dữ liệu: ${JSON.stringify(payload)}`;
+  const schema = listSchema({ idx: { type: "INTEGER" }, score: { type: "INTEGER" } });
+
+  try {
+    const scores = await callGemini(
+      "Chấm điểm", prompt, schema,
+      p => p.score >= 1 && p.score <= 10 && candidates[p.idx],
+      candidates.length
+    );
+    const best = candidates
+      .map((a, idx) => ({ ...a, score: scores.find(p => p.idx === idx).score }))
+      .filter(a => a.score >= TECH_MIN_SCORE)
+      .sort((a, b) => b.score - a.score || b.pubTime - a.pubTime);
+    return best.length ? best : newest;
+  } catch (err) {
+    console.warn("Không chấm được bài công nghệ, lấy bài mới nhất:", err.message);
+    return newest;
   }
 }
 
@@ -217,9 +274,7 @@ async function processAll(list) {
   const result = [];
   const batchSize = 10;
   for (let i = 0; i < list.length; i += batchSize) {
-    const chunk = list.slice(i, i + batchSize);
-    const summarized = await summarizeBatch(chunk);
-    result.push(...summarized);
+    result.push(...(await summarizeBatch(list.slice(i, i + batchSize))));
     await new Promise(r => setTimeout(r, 1000));
   }
   return result;
@@ -231,15 +286,25 @@ async function main() {
   fs.mkdirSync(dataDir, { recursive: true });
 
   console.log(`Đang lấy báo cho ngày ${dateStr}...`);
-  const vnRaw = await fetchRegion(VN_FEEDS, "vn");
-  const worldRaw = await fetchRegion(WORLD_FEEDS, "world");
+  const [vnAll, worldAll, techAll] = await Promise.all([
+    fetchRegion(VN_FEEDS, "vn"),
+    fetchRegion(WORLD_FEEDS, "world"),
+    fetchRegion(TECH_FEEDS, "tech")
+  ]);
+  const vnRaw = vnAll.slice(0, TARGET_COUNT);
+  const worldRaw = worldAll.slice(0, TARGET_COUNT);
 
-  console.log(`Đã lấy: ${vnRaw.length} VN, ${worldRaw.length} Thế giới. Đang tóm tắt...`);
-  const [vn, world] = await Promise.all([processAll(vnRaw), processAll(worldRaw)]);
+  console.log(`Đã lấy: ${vnRaw.length} VN, ${worldRaw.length} Thế giới, ${techAll.length} Công nghệ. Đang tóm tắt...`);
+  const [vn, world, tech] = await Promise.all([
+    processAll(vnRaw),
+    processAll(worldRaw),
+    pickBestTech(techAll).then(processAll)
+  ]);
+  console.log(`Chọn được ${tech.length} bài công nghệ hay`);
 
   fs.writeFileSync(
     path.join(dataDir, `${dateStr}.json`),
-    JSON.stringify({ date: dateStr, vn, world }, null, 2),
+    JSON.stringify({ date: dateStr, vn, world, tech }, null, 2),
     "utf-8"
   );
 

@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Điểm Tin 50/50</title>
+  <title>Điểm Tin Sáng</title>
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-title" content="Điểm Tin" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { -webkit-tap-highlight-color: transparent; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -14,9 +18,12 @@
   <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200 px-4 pt-3 pb-3">
     <div class="max-w-2xl mx-auto space-y-2.5">
       <div class="flex items-center justify-between gap-2">
-        <div>
-          <h1 class="text-lg font-bold tracking-tight text-slate-900">Điểm Tin Sáng</h1>
-          <p id="status-text" class="text-[11px] text-slate-500">50 VN • 50 Thế giới</p>
+        <div class="flex items-center gap-2 min-w-0">
+          <img src="icons/logo.svg" alt="" class="w-9 h-9 shrink-0" />
+          <div class="min-w-0">
+            <h1 class="text-base font-bold tracking-tight text-slate-900 whitespace-nowrap">Điểm Tin Sáng</h1>
+            <p id="status-text" class="text-[11px] leading-tight text-slate-500">Tin mỗi sáng</p>
+          </div>
         </div>
 
         <!-- Chọn ngày trong tháng -->
@@ -29,14 +36,20 @@
       </div>
 
       <!-- Tabs -->
-      <div class="grid grid-cols-2 gap-2 bg-slate-100 p-1 rounded-xl">
-        <button id="tab-vn" onclick="switchTab('vn')" class="py-1.5 text-sm font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm">
-          Việt Nam (<span id="count-vn">0</span>)
+      <div class="grid grid-cols-3 gap-1 bg-slate-100 p-1 rounded-xl">
+        <button id="tab-vn" onclick="switchTab('vn')" class="py-1.5 text-[13px] font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm">
+          Việt Nam <span id="count-vn" class="block text-[11px] font-medium text-slate-400">0</span>
         </button>
-        <button id="tab-world" onclick="switchTab('world')" class="py-1.5 text-sm font-semibold rounded-lg transition text-slate-500">
-          Thế giới (<span id="count-world">0</span>)
+        <button id="tab-world" onclick="switchTab('world')" class="py-1.5 text-[13px] font-semibold rounded-lg transition text-slate-500">
+          Thế giới <span id="count-world" class="block text-[11px] font-medium text-slate-400">0</span>
+        </button>
+        <button id="tab-tech" onclick="switchTab('tech')" class="py-1.5 text-[13px] font-semibold rounded-lg transition text-slate-500">
+          Công nghệ <span id="count-tech" class="block text-[11px] font-medium text-slate-400">0</span>
         </button>
       </div>
+
+      <!-- Lọc theo chủ đề -->
+      <div id="topic-bar" class="flex gap-1.5 overflow-x-auto -mx-4 px-4" style="scrollbar-width: none"></div>
     </div>
   </header>
 
@@ -45,7 +58,15 @@
   <script>
     let currentTab = "vn";
     let currentDate = "";
-    let currentData = { vn: [], world: [] };
+    const TABS = ["vn", "world", "tech"];
+    const ALL_TOPICS = "Tất cả";
+    let currentTopic = ALL_TOPICS;
+    let currentData = {};
+
+    function escapeHtml(text) {
+      const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+      return String(text ?? "").replace(/[&<>"']/g, c => map[c]);
+    }
 
     function getStorageKey(dateStr) {
       return `news_read_${dateStr}`;
@@ -72,15 +93,34 @@
 
     function switchTab(tab) {
       currentTab = tab;
-      document.getElementById("tab-vn").className =
-        tab === "vn"
-          ? "py-1.5 text-sm font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm"
-          : "py-1.5 text-sm font-semibold rounded-lg transition text-slate-500";
-      document.getElementById("tab-world").className =
-        tab === "world"
-          ? "py-1.5 text-sm font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm"
-          : "py-1.5 text-sm font-semibold rounded-lg transition text-slate-500";
+      currentTopic = ALL_TOPICS;
+      for (const t of TABS) {
+        document.getElementById(`tab-${t}`).className =
+          "py-1.5 text-[13px] font-semibold rounded-lg transition " +
+          (t === tab ? "bg-white text-slate-900 shadow-sm" : "text-slate-500");
+      }
       render();
+    }
+
+    function switchTopic(topic) {
+      currentTopic = topic;
+      render();
+      window.scrollTo(0, 0);
+    }
+
+    function renderTopicBar(list) {
+      const counts = new Map([[ALL_TOPICS, list.length]]);
+      list.forEach(n => n.topic && counts.set(n.topic, (counts.get(n.topic) || 0) + 1));
+      const topics = [...counts].sort((a, b) =>
+        (b[0] === ALL_TOPICS) - (a[0] === ALL_TOPICS) || b[1] - a[1]);
+
+      const bar = document.getElementById("topic-bar");
+      bar.classList.toggle("hidden", topics.length < 2);
+      bar.innerHTML = topics.map(([topic, n]) => `
+        <button data-topic="${escapeHtml(topic)}" onclick="switchTopic(this.dataset.topic)"
+          class="shrink-0 text-xs font-semibold px-3 py-1.5 rounded-full ${
+            topic === currentTopic ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-600"
+          }">${escapeHtml(topic)} ${n}</button>`).join("");
     }
 
     function shiftDate(deltaDays) {
@@ -93,6 +133,7 @@
 
     async function loadByDate(dateStr) {
       currentDate = dateStr;
+      currentTopic = ALL_TOPICS;
       const container = document.getElementById("news-container");
       container.innerHTML = `<p class="text-center text-sm text-slate-400 py-10">Đang tải dữ liệu ngày ${dateStr}...</p>`;
 
@@ -101,12 +142,12 @@
         if (!res.ok) throw new Error("Không có dữ liệu");
         currentData = await res.json();
         document.getElementById("status-text").innerText =
-          `${currentData.vn.length} VN • ${currentData.world.length} Thế giới`;
+          `${TABS.reduce((n, t) => n + (currentData[t] || []).length, 0)} tin trong ngày`;
         render();
       } catch {
-        currentData = { vn: [], world: [] };
-        document.getElementById("count-vn").innerText = "0";
-        document.getElementById("count-world").innerText = "0";
+        currentData = {};
+        TABS.forEach(t => (document.getElementById(`count-${t}`).innerText = "0"));
+        renderTopicBar([]);
         document.getElementById("status-text").innerText = "Chưa có dữ liệu";
         container.innerHTML = `
           <div class="bg-white rounded-2xl p-6 text-center border border-slate-200">
@@ -118,19 +159,24 @@
 
     function render() {
       const readIds = getReadIds(currentDate);
-      const vnList = currentData.vn || [];
-      const worldList = currentData.world || [];
+      for (const t of TABS) {
+        const list = currentData[t] || [];
+        const unread = list.filter(n => !readIds.includes(n.id)).length;
+        document.getElementById(`count-${t}`).innerText = `${unread}/${list.length}`;
+      }
 
-      const vnUnread = vnList.filter(n => !readIds.includes(n.id)).length;
-      const worldUnread = worldList.filter(n => !readIds.includes(n.id)).length;
-      document.getElementById("count-vn").innerText = `${vnUnread}/${vnList.length}`;
-      document.getElementById("count-world").innerText = `${worldUnread}/${worldList.length}`;
+      const tabList = currentData[currentTab] || [];
+      renderTopicBar(tabList);
 
-      const items = (currentTab === "vn" ? vnList : worldList)
-        .slice()
+      const items = tabList
+        .filter(n => currentTopic === ALL_TOPICS || n.topic === currentTopic)
         .sort((a, b) => (readIds.includes(a.id) ? 1 : 0) - (readIds.includes(b.id) ? 1 : 0));
 
       const container = document.getElementById("news-container");
+      if (!items.length) {
+        container.innerHTML = `<p class="text-center text-sm text-slate-400 py-10">Chưa có bài trong mục này</p>`;
+        return;
+      }
       container.innerHTML = items.map(item => {
         const isRead = readIds.includes(item.id);
         return `
@@ -141,8 +187,10 @@
               <div class="flex items-center gap-2 text-xs">
                 <span class="font-semibold px-2 py-0.5 rounded-md ${
                   isRead ? "bg-slate-200 text-slate-600" : "bg-blue-50 text-blue-700"
-                }">${item.source}</span>
-                <span class="text-slate-400">${item.time || ""}</span>
+                }">${escapeHtml(item.source)}</span>
+                <span class="text-slate-400">${escapeHtml(item.time)}</span>
+                ${item.topic ? `<span class="text-slate-500">${escapeHtml(item.topic)}</span>` : ""}
+                ${item.score ? `<span class="font-semibold text-amber-600">★ ${escapeHtml(item.score)}/10</span>` : ""}
               </div>
               <span class="text-[11px] font-medium px-2 py-0.5 rounded-full ${
                 isRead ? "bg-slate-200 text-slate-600" : "bg-emerald-50 text-emerald-700"
@@ -150,15 +198,15 @@
             </div>
 
             <h2 class="text-sm font-bold leading-snug mb-2 ${isRead ? "line-through text-slate-500" : "text-slate-900"}">
-              ${item.title}
+              ${escapeHtml(item.title)}
             </h2>
 
             <ul class="space-y-1 mb-3 text-xs text-slate-600 list-disc pl-4">
-              ${(item.summary || []).map(p => `<li>${p}</li>`).join("")}
+              ${(item.summary || []).map(p => `<li>${escapeHtml(p)}</li>`).join("")}
             </ul>
 
             <div class="flex items-center justify-between pt-2 border-t border-slate-100">
-              <a href="${item.url}" target="_blank" rel="noopener noreferrer"
+              <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer"
                 class="text-xs font-semibold text-blue-600 hover:underline">
                 Đọc bài gốc →
               </a>
