@@ -2,15 +2,547 @@
   "date": "2026-12-28",
   "vn": [
     {
+      "id": "vn-3dc8bb67f32a",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:46",
+      "title": "Thứ trưởng Ngoại giao Cuba lên tiếng",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "Một số quan chức Cuba lên tiếng ngày 28.12.",
+        "Diễn ra không lâu sau khi Tổng thống Mỹ Donald Trump xác nhận tấn công Cuba."
+      ],
+      "url": "https://thanhnien.vn/thu-truong-ngoai-giao-cuba-len-tieng-185261228162420337.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/gu5qrp2x6zmvfppjaujtbh2ilq-17984489401211301759885-21-0-696-1080-crop-1798448945050617222596.jpg"
+    },
+    {
+      "id": "vn-bb3b0a69b221",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:43",
+      "title": "Tân binh Trường CĐ Công nghiệp Huế: Không phải 'tay mơ'",
+      "topic": "Thể thao",
+      "summary": [
+        "Đội bóng Trường CĐ Công nghiệp Huế lần đầu dự vòng loại giải bóng đá Thanh Niên sinh viên Việt Nam lần V - 2027 Cúp THACO.",
+        "Hơn 80% lực lượng là sinh viên năm nhất nhưng có nền tảng bóng đá sinh viên cố đô."
+      ],
+      "url": "https://thanhnien.vn/tan-binh-truong-cd-cong-nghiep-hue-khong-phai-tay-mo-185261228155255941.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/tnw-lequ8765-1798447160108362279335-23-0-1623-2560-crop-17984473971301690177690.jpg"
+    },
+    {
+      "id": "vn-2665e1036687",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:43",
+      "title": "Ưu, nhược điểm của xe máy điện dùng pin tháo rời, người mua cần biết",
+      "topic": "Khoa học - Công nghệ",
+      "summary": [
+        "Xe máy điện pin tháo rời thuận tiện khi sạc và linh hoạt thay thế, nâng cấp.",
+        "Thiết kế này có bất tiện về trọng lượng và khả năng bảo quản."
+      ],
+      "url": "https://thanhnien.vn/uu-nhuoc-diem-cua-xe-may-dien-dung-pin-thao-roi-nguoi-mua-can-biet-185260929141926304.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/tnw-xe-may-dien-doi-pin-thanhnien-1-17984207017441499125310-0-174-1440-2478-crop-1798420947891662158455-1798420962325120888766.jpg"
+    },
+    {
+      "id": "vn-560455b48218",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "16:37",
+      "title": "Quỹ Hy vọng nâng cấp điều kiện học cho hơn 100.000 trẻ em vùng khó khăn",
+      "topic": "Giáo dục",
+      "summary": [
+        "Năm 2026, Quỹ Hy vọng xây mới, cải tạo hơn 270 công trình trường học.",
+        "Góp phần thay đổi điều kiện học tập cho hơn 100.000 trẻ em vùng sâu, biên giới."
+      ],
+      "url": "https://vnexpress.net/quy-hy-vong-nang-cap-dieu-kien-hoc-cho-hon-100-000-tre-em-vung-kho-khan-5161026.html",
+      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/28/a-nh-ma-n-hi-nh-lu-c-179843963-8276-1319-1798439859.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=I6IK-hn62RhEb7DiAPtj6g"
+    },
+    {
+      "id": "vn-c402c5d7c82a",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:34",
+      "title": "Gần 10.000 tỉ đồng và sau 10 năm chờ đợi, dự án ngăn triều TP.HCM về đích",
+      "topic": "Xã hội",
+      "summary": [
+        "Dự án ngăn triều gần 10.000 tỉ đồng tại TP.HCM khánh thành sau 10 năm triển khai.",
+        "Công trình bảo vệ khoảng 570 km², phục vụ khoảng 6,5 triệu người dân giúp giảm ngập."
+      ],
+      "url": "https://thanhnien.vn/gan-10000-ti-dong-va-sau-10-nam-cho-doi-du-an-ngan-trieu-tphcm-ve-dich-185261228141737423.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/avatar1798447510477-17984475116191054127195.jpeg"
+    },
+    {
+      "id": "vn-01d1c49319b5",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:27",
+      "title": "Bắt bị can lợi dụng quyền tự do xâm phạm lợi ích của tổ chức cá nhân",
+      "topic": "Pháp luật",
+      "summary": [
+        "Công an tỉnh An Giang bắt tạm giam Phan Thị Tú Nga (27 tuổi).",
+        "Bị can phạm tội lợi dụng quyền tự do dân chủ xâm phạm lợi ích hợp pháp của tổ chức, cá nhân."
+      ],
+      "url": "https://thanhnien.vn/bat-bi-can-loi-dung-quyen-tu-do-xam-pham-loi-ich-cua-to-chuc-ca-nhan-185261228153815374.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/nga-1-1798446775947556407682-0-0-750-1200-crop-17984472614191369167894.jpg"
+    },
+    {
+      "id": "vn-87928522da4a",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:26",
+      "title": "Biệt đội Cấp cứu 916 - Hoàn Mỹ Cửu Long: Hỗ trợ cấp cứu tận nơi 24/7",
+      "topic": "Sức khỏe",
+      "summary": [
+        "Biệt đội Cấp cứu 916 của Bệnh viện Đa khoa Hoàn Mỹ Cửu Long hoạt động 24/7.",
+        "Hỗ trợ sơ cấp cứu và vận chuyển người bệnh miễn phí trong bán kính 20 km tại nội ô TP.Cần Thơ."
+      ],
+      "url": "https://thanhnien.vn/biet-doi-cap-cuu-916-hoan-my-cuu-long-ho-tro-cap-cuu-tan-noi-24-7-185261228163242065.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/a1-17984500374261680902517-155-0-1755-2560-crop-17984500635971185699101.jpg"
+    },
+    {
+      "id": "vn-d7ff754baf68",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "16:23",
+      "title": "Hơn 1.000 bệnh nhân khó khăn được hỗ trợ điều trị",
+      "topic": "Sức khỏe",
+      "summary": [
+        "Năm 2026, Quỹ Hy vọng hỗ trợ điều trị hơn 1.000 bệnh nhân có hoàn cảnh khó khăn.",
+        "Tổng giá trị duyệt tài trợ đạt hơn 29 tỷ đồng."
+      ],
+      "url": "https://vnexpress.net/hon-1-000-benh-nhan-kho-khan-duoc-ho-tro-dieu-tri-5161029.html",
+      "image": "https://vcdn1-giadinh.vnecdn.net/2026/12/28/a-nh-ma-n-hi-nh-lu-c-179844005-7191-4084-1798440198.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PS5bda3lMY0RVEfHeq41-w"
+    },
+    {
+      "id": "vn-a926e8f682bf",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "16:21",
+      "title": "Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương theo vị trí, năng lực",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu nghiên cứu cải cách tiền lương, đãi ngộ khu vực công.",
+        "Cải cách phù hợp với vị trí, trách nhiệm, năng lực và kết quả công việc."
+      ],
+      "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-nghien-cuu-cai-cach-tien-luong-theo-vi-tri-nang-luc-5161106.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm30-wm30-tong-bi-thu-chu-tich-nuoc-8325-1170-1798449655.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y9XYo3B__7-_Wm_T_yXuag"
+    },
+    {
+      "id": "vn-82f5317c7645",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:20",
+      "title": "Đau đầu gối khi trời lạnh: 5 dấu hiệu cảnh báo thoái hóa khớp",
+      "topic": "Sức khỏe",
+      "summary": [
+        "Đầu gối thường xuyên đau nhức, cứng khớp mỗi khi trời lạnh.",
+        "Đây có thể là dấu hiệu cảnh báo sức khỏe xương khớp đang suy giảm."
+      ],
+      "url": "https://thanhnien.vn/dau-dau-goi-khi-troi-lanh-5-dau-hieu-canh-bao-thoai-hoa-khop-18526122815384649.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/1798446153316678418062856286867067841806285628686706da61efbb74c9ac5ed0daa269e65a014-17984469301541871628420-64-0-1024-1536-crop-1798447020685650176019.jpg"
+    },
+    {
+      "id": "vn-f6d196855132",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:19",
+      "title": "Tổng Bí thư, Chủ tịch nước: Đảng phải thật sự trong sạch, liêm chính, nghiêm minh",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu xây dựng Đảng thật sự trong sạch, liêm chính, nghiêm minh.",
+        "Cấp ủy, tổ chức đảng cần thường xuyên tự đổi mới, chỉnh đốn và nâng cao năng lực quản trị."
+      ],
+      "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-dang-phai-that-su-trong-sach-liem-chinh-nghiem-minh-185261228160511894.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/tbt-2812-17984484702201214817256-98-0-1521-2277-crop-17984485049661248563385.jpg"
+    },
+    {
+      "id": "vn-7caa98f6805b",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:13",
+      "title": "Sợ đau, người phụ nữ 45 tuổi trì hoãn điều trị bệnh tim bẩm sinh hàng chục năm",
+      "topic": "Sức khỏe",
+      "summary": [
+        "Người phụ nữ 45 tuổi ở Cần Thơ trì hoãn điều trị thông liên thất hàng chục năm vì sợ đau.",
+        "Bệnh nhân đã quyết định điều trị bằng phương pháp can thiệp ít xâm lấn."
+      ],
+      "url": "https://thanhnien.vn/so-dau-nguoi-phu-nu-45-tuoi-tri-hoan-dieu-tri-benh-tim-bam-sinh-hang-chuc-nam-18526122816205496.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/43ae65b5-b2ca-41bd-9b43-72b364c9b01b-1798449618576131254070-166-0-1762-2554-crop-1798449634812373656579.jpg"
+    },
+    {
+      "id": "vn-0ba916f2fd9f",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:10",
+      "title": "Lấy ý kiến phong tặng danh hiệu Anh hùng LLVTND cho nguyên Thủ tướng Nguyễn Tấn Dũng",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "UBND tỉnh An Giang lấy ý kiến nhân dân về việc phong tặng danh hiệu Anh hùng LLVTND cho nguyên Thủ tướng Nguyễn Tấn Dũng.",
+        "Danh hiệu được đề xuất là Anh hùng lực lượng vũ trang nhân dân."
+      ],
+      "url": "https://thanhnien.vn/lay-y-kien-phong-tang-danh-hieu-anh-hung-llvtnd-cho-nguyen-thu-tuong-nguyen-tan-dung-185261228150705841.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/tt-17979234152981106987387-0-0-731-1170-crop-17984451051511183854130.jpg"
+    },
+    {
+      "id": "vn-4d06820d5ece",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "16:09",
+      "title": "Lâm Đồng bắn pháo hoa 18 điểm mừng Tết Đinh Mùi",
+      "topic": "Xã hội",
+      "summary": [
+        "Lâm Đồng sẽ bắn 1.500 giàn pháo hoa tầm thấp tại 18 điểm trong đêm giao thừa Tết Đinh Mùi 2027.",
+        "Địa điểm bắn trải dài từ Đà Lạt, Phan Thiết đến đảo Phú Quý."
+      ],
+      "url": "https://vnexpress.net/lam-dong-ban-phao-hoa-18-diem-mung-tet-dinh-mui-5161102.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/phao-hoa-tren-song-ca-ty-giao-5071-6423-1798447080.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6FQjiafowmazTUP5pnEpUA"
+    },
+    {
+      "id": "vn-f48314e6d7c9",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:01",
+      "title": "Hoiana Shores Golf Club thăng hạng trong Top 100 Sân golf tốt nhất thế giới năm 2026",
+      "topic": "Thể thao",
+      "summary": [
+        "Hoiana Shores Golf Club thăng hạng lên vị trí thứ 90 trong Top 100 Sân golf tốt nhất thế giới năm 2026 của Golf World.",
+        "Đây là đại diện duy nhất của Việt Nam và là một trong ba sân golf châu Á được vinh danh."
+      ],
+      "url": "https://thanhnien.vn/hoiana-shores-golf-club-thang-hang-trong-top-100-san-golf-tot-nhat-the-gioi-nam-2026-185261228160909223.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/1-17984485286651123758876-0-0-900-1440-crop-1798448543309761828744.jpg"
+    },
+    {
+      "id": "vn-885408f1387a",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "16:00",
+      "title": "GS Terence Tao: 'Phụ thuộc AI có thể gây béo phì nhận thức'",
+      "topic": "Khoa học - Công nghệ",
+      "summary": [
+        "GS Terence Tao cảnh báo việc quá phụ thuộc vào AI có thể dẫn đến nguy cơ \"béo phì nhận thức\".",
+        "Việc tiếp nhận quá nhiều giải pháp từ AI khiến bộ não không còn được rèn luyện."
+      ],
+      "url": "https://vnexpress.net/gs-terence-tao-phu-thuoc-ai-co-the-gay-beo-phi-nhan-thuc-5160960.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/terencetaodailyshow-1798431153-9098-1798431603.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wuBc7Co49ljSz5POaE13CQ"
+    },
+    {
+      "id": "vn-bee6fa751e74",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:00",
+      "title": "TP.HCM rà soát, sắp xếp lại bộ máy hành chính trong quý 1/2027",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "UBND TP.HCM yêu cầu rà soát và xây dựng phương án sắp xếp lại các đơn vị bộ máy hành chính chưa đáp ứng.",
+        "Công tác rà soát, sắp xếp bộ máy hành chính dự kiến hoàn thành trong quý 1/2027."
+      ],
+      "url": "https://thanhnien.vn/tphcm-ra-soat-sap-xep-lai-bo-may-hanh-chinh-trong-quy-1-2027-185261228152405309.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/tnw-trung-tam-phuc-vu-hanh-chinh-cong-phuong-trung-my-tay-tphcm-sy-dong-17984465942351861321-323-740-1441-2529-crop-1798446803991444128316-1798446835672236480146.jpg"
+    },
+    {
+      "id": "vn-bda19ba1b40a",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:00",
+      "title": "Không cần rực rỡ vẫn chiếm trọn ánh nhìn với trang phục tông trầm",
+      "topic": "Đời sống",
+      "summary": [
+        "Trang phục tông trầm trở thành lựa chọn hàng đầu của thế hệ trẻ yêu thích vẻ đẹp tinh tế.",
+        "Phong cách này không còn bị coi là già dặn hay nhàm chán."
+      ],
+      "url": "https://thanhnien.vn/khong-can-ruc-ro-van-chiem-tron-anh-nhin-voi-trang-phuc-tong-tram-185261227105346867.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/27/04-17982999535792096699149-531-0-2131-2560-crop-17983557344221934004899.jpg"
+    },
+    {
+      "id": "vn-0214cf8b31ca",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:00",
+      "title": "Lái xe PHEV thế nào để tối ưu tiết kiệm nhiên liệu?",
+      "topic": "Khoa học - Công nghệ",
+      "summary": [
+        "Lựa chọn chế độ vận hành phù hợp giúp xe PHEV tối ưu khả năng tiết kiệm nhiên liệu.",
+        "Việc này giúp người dùng khai thác tối đa ưu điểm của dòng xe hybrid cắm sạc ngoài."
+      ],
+      "url": "https://thanhnien.vn/lai-xe-phev-the-nao-de-toi-uu-tiet-kiem-nhien-lieu-185261227075738041.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/tnw-hinh-5-17984430844322068625873-107-0-1707-2560-crop-1798443092410561993849.jpg"
+    },
+    {
+      "id": "vn-b04558e4ee0f",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "16:00",
+      "title": "Xổ số miền Nam ngày 28 tháng 12 - Kết quả xổ số hôm nay thứ hai",
+      "topic": "Xã hội",
+      "summary": [
+        "Thông tin kết quả xổ số miền Nam trực tiếp ngày 28 tháng 12.",
+        "Cung cấp kết quả XSMN, XSMB, XSMT và xổ số điện toán vào thứ hai ngày 28.12.2026."
+      ],
+      "url": "https://thanhnien.vn/xo-so-mien-nam-ngay-28-thang-12-ket-qua-xo-so-hom-nay-thu-hai-185261224100524577.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/2/kqxs-formal-2026-17936004269611251665597.png"
+    },
+    {
+      "id": "vn-86f5add3c828",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:55",
+      "title": "Hình ảnh đầu tiên của Xuân Son trong màu áo CLB CAND, cuộc đua thăng hạng V-League sắp đổi chiều?",
+      "topic": "Thể thao",
+      "summary": [
+        "Xuân Son xuất hiện trong màu áo CLB Công an Nhân dân (CAND).",
+        "Bản hợp đồng mới giúp CLB CAND lấy lại vị thế trong cuộc đua thăng hạng V-League."
+      ],
+      "url": "https://thanhnien.vn/xuan-son-giup-clb-cand-dao-chieu-cuoc-dua-thang-hang-v-league-185261228154144415.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/img9585-17984488083091027485258-17-0-777-1216-crop-17984489209971221261186.jpeg"
+    },
+    {
+      "id": "vn-0a0bcd84cbf6",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:54",
+      "title": "Trường ĐH Nam Cần Thơ tìm lại hình ảnh 'ngựa ô' tại TNSV THACO CUP 2027",
+      "topic": "Thể thao",
+      "summary": [
+        "Trường ĐH Nam Cần Thơ nỗ lực tìm lại khí thế 'ngựa ô' tại TNSV THACO CUP 2027.",
+        "Mục tiêu của trường là quyết tâm giành vé dự vòng chung kết."
+      ],
+      "url": "https://thanhnien.vn/truong-dh-nam-can-tho-tim-lai-hinh-anh-ngua-o-tai-tnsv-thaco-cup-2027-185261227111226638.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/27/tnw-1-17685307818732095484413-17983433351891732349957-47-0-1247-1920-crop-17983433429511401047260-1798343440506760120559.jpg"
+    },
+    {
+      "id": "vn-ca01d92cb219",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:52",
+      "title": "Bank of “Say Hi” - TPBank: Khép năm đầy dấu ấn, mở năm đầy bất ngờ",
+      "topic": "Giải trí",
+      "summary": [
+        "SAY HI 2027 và Bank of 'Say Hi' – TPBank tổ chức sự kiện âm nhạc và pháo hoa chào năm mới bên sông Sài Gòn.",
+        "Chương trình khép lại năm cũ đầy dấu ấn và hứa hẹn mang đến nhiều bất ngờ cho cộng đồng."
+      ],
+      "url": "https://thanhnien.vn/bank-of-say-hy-tpbank-khep-nam-day-dau-an-mo-nam-day-bat-ngo-185261228160941932.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/1-179844833370487994872-0-96-540-960-crop-1798448345294185077920.jpg"
+    },
+    {
+      "id": "vn-177b0d9b8e53",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:50",
+      "title": "Xa Thi Mạn sau biến cố",
+      "topic": "Giải trí",
+      "summary": [
+        "Xa Thi Mạn vừa trải qua Giáng sinh buồn sau biến cố mẹ ruột qua đời.",
+        "Nữ diễn viên đang tập trung ổn định tinh thần trước khi trở lại với lịch trình công việc."
+      ],
+      "url": "https://thanhnien.vn/xa-thi-man-sau-bien-co-185261228145855225.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/x3-17984440835441398145662-0-268-632-1280-crop-17984446717301796315854.png"
+    },
+    {
+      "id": "vn-f0adec27af14",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:47",
+      "title": "Xâm nhập mặn bất thường ngay đầu mùa khô, vì sao?",
+      "topic": "Xã hội",
+      "summary": [
+        "Đợt xâm nhập mặn đầu mùa khô lấn sâu tới 50km trên các nhánh sông.",
+        "Mức độ xâm nhập mặn thực tế diễn ra bất thường và sâu hơn dự báo 2km."
+      ],
+      "url": "https://thanhnien.vn/xam-nhap-man-bat-thuong-ngay-dau-mua-kho-vi-sao-185261228154344239.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/anh-man-hinh-2026-12-28-luc-153650-17984471850852081779362-0-65-1302-2148-crop-1798447199780953534719.png"
+    },
+    {
+      "id": "vn-e1a85a418918",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:46",
+      "title": "HUTECH 2026 - Một thế hệ tài năng, muôn hành trình tỏa sáng",
+      "topic": "Giáo dục",
+      "summary": [
+        "Sinh viên HUTECH năm 2026 ghi dấu ấn với nhiều dự án nghiên cứu và sáng tạo nghệ thuật.",
+        "Mỗi sinh viên kiên trì theo đuổi hành trình riêng để khẳng định năng lực bản thân."
+      ],
+      "url": "https://thanhnien.vn/hutech-2026-mot-the-he-tai-nang-muon-hanh-trinh-toa-sang-185261228144043587.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/cover-des-17984501983271829562899-0-65-996-1659-crop-17984502280691697139657.jpg"
+    },
+    {
+      "id": "vn-3c46c933be56",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:45",
+      "title": "HOSE tiếp nhận gần 300 mã cổ phiếu, quy mô vốn hóa đạt 8,11 triệu tỉ đồng",
+      "topic": "Kinh tế",
+      "summary": [
+        "HOSE chính thức làm lễ tiếp nhận gần 300 mã cổ phiếu từ Sở Giao dịch chứng khoán Hà Nội vào sáng 28.12.",
+        "Sự kiện này đưa quy mô vốn hóa của HOSE đạt mức 8,11 triệu tỉ đồng."
+      ],
+      "url": "https://thanhnien.vn/hose-tiep-nhan-gan-300-co-phieu-quy-mo-von-hoa-dat-811-trieu-ti-dong-185261228153715541.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/hose-3-17984469279621418988553-33-0-1633-2560-crop-17984470023941463203992.jpg"
+    },
+    {
+      "id": "vn-c9369946c590",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:42",
+      "title": "Cảnh báo mã độc giả dạng phim truyền hình nhắm vào người dùng Windows",
+      "topic": "Khoa học - Công nghệ",
+      "summary": [
+        "Tin tặc lợi dụng trang tải phim lậu lâu năm để phát tán mã độc tới người dùng Windows.",
+        "Mã độc này hiện tại chưa bị nhiều phần mềm bảo mật nhận diện."
+      ],
+      "url": "https://thanhnien.vn/canh-bao-ma-doc-gia-dang-phim-truyen-hinh-nham-vao-nguoi-dung-windows-185261228152428509.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/corrupted-cinema-data-stream-1798446657400304226893-0-0-941-1506-crop-179844669605479099922.png"
+    },
+    {
+      "id": "vn-98ddea66a692",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "15:38",
+      "title": "140 khách bị rút tiền sau sự cố an ninh mạng, Maybank nói sẽ hoàn tiền",
+      "topic": "Pháp luật",
+      "summary": [
+        "Sự cố an ninh mạng tại Maybank khiến 138 khách hàng bị rút trái phép tổng cộng 227.000 SGD.",
+        "Phía Maybank thông báo sẽ thực hiện hoàn tiền cho các khách hàng bị ảnh hưởng."
+      ],
+      "url": "https://vnexpress.net/140-khach-bi-rut-tien-sau-su-co-an-ninh-mang-maybank-noi-se-hoan-tien-5161086.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/maybank-singapore-anh-kg-krish-5542-2480-1798445696.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=IkbE0p9ma4pnjnK6ibpuYg"
+    },
+    {
+      "id": "vn-f9790d5ccf24",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "15:32",
+      "title": "Lấy ý kiến xét tặng danh hiệu Anh hùng LLVT cho nguyên Thủ tướng Nguyễn Tấn Dũng",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "UBND tỉnh An Giang lấy ý kiến người dân về việc xét tặng danh hiệu Anh hùng LLVT nhân dân cho nguyên Thủ tướng Nguyễn Tấn Dũng.",
+        "Danh hiệu được đề xuất xem xét cho thành tích trong thời kỳ kháng chiến."
+      ],
+      "url": "https://vnexpress.net/lay-y-kien-xet-tang-danh-hieu-anh-hung-llvt-cho-nguyen-thu-tuong-nguyen-tan-dung-5161081.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-wm1-baucu-1798446643-9545-1798446752.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=03cGZqoGhBkI2d8ximNjxg"
+    },
+    {
+      "id": "vn-5a6a0e6a1cf8",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:32",
+      "title": "Cựu Thủ tướng Bangladesh Hasina xuất hiện tại biên giới Ấn Độ, quyết tâm về nước",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "Cựu Thủ tướng Bangladesh Sheikh Hasina lần đầu xuất hiện tại biên giới Ấn Độ.",
+        "Bà bày tỏ quyết tâm trở về nước sau thời gian sống lưu vong từ năm 2024."
+      ],
+      "url": "https://thanhnien.vn/cuu-thu-tuong-bangladesh-hasina-xuat-hien-tai-bien-gioi-an-do-quyet-tam-ve-nuoc-18526122815113334.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/2026-12-28t061643z226430314rc2tgpa8yf6mrtrmadp3bangladesh-politics-hasina-1798444084794238781874-0-0-3328-5324-crop-17984442033901463474920.jpg"
+    },
+    {
+      "id": "vn-f08b88351e3b",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:30",
+      "title": "Tổng thống Trump: Mỹ đã tấn công Cuba",
+      "topic": "Chính trị - Quân sự",
+      "summary": [
+        "Tổng thống Mỹ Donald Trump tuyên bố đã tấn công vào mục tiêu quân sự ở Cuba.",
+        "Sự việc diễn ra vào ngày 28.12."
+      ],
+      "url": "https://thanhnien.vn/tong-thong-trump-my-da-tan-cong-cuba-185261228145658214.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/trump-17984465520841230370925-0-0-1000-1600-crop-1798446555315665848732.jpg"
+    },
+    {
+      "id": "vn-324ebbcd0eea",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:26",
+      "title": "MissWhite và hành trình phát triển mỹ phẩm chăm sóc da từ chiết xuất nghệ",
+      "topic": "Đời sống",
+      "summary": [
+        "Thương hiệu MissWhite có gần 20 năm phát triển trên thị trường mỹ phẩm Việt Nam.",
+        "Chuyên cung cấp các dòng sản phẩm chăm sóc da chiết xuất từ nghệ đáp ứng nhiều nhu cầu khác nhau."
+      ],
+      "url": "https://thanhnien.vn/misswhite-va-hanh-trinh-phat-trien-my-pham-cham-soc-da-tu-chiet-xuat-nghe-185261228152758185.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/image002-1798446326047191202396-0-0-377-604-crop-1798446412879621656018.jpg"
+    },
+    {
+      "id": "vn-a281f81dabae",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:26",
+      "title": "Sao Việt kiều trị giá 1.800 tỉ đồng khiến fan khu vực xôn xao khi đá phủi tại Phú Quốc",
+      "topic": "Thể thao",
+      "summary": [
+        "Tiền vệ Việt kiều trị giá 1.800 tỉ đồng Ibrahim Maza bất ngờ đá phủi tại Phú Quốc.",
+        "Sự kiện này khiến cộng đồng người hâm mộ bóng đá Đông Nam Á xôn xao."
+      ],
+      "url": "https://thanhnien.vn/sao-viet-kieu-tri-gia-1800-ti-dong-khien-fan-khu-vuc-xon-xao-khi-da-phui-tai-phu-quoc-185261228151546211.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/ibra0-17984456626951536932942-0-71-388-692-crop-1798445694709200776709.gif"
+    },
+    {
+      "id": "vn-f8c40c72db3b",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "15:20",
+      "title": "Hai khối sắt hoen gỉ nghi là xác tàu đắm lộ trên bãi biển Nha Trang",
+      "topic": "Xã hội",
+      "summary": [
+        "Hai khối sắt hoen gỉ nghi là xác tàu đắm lộ diện trên bãi biển Nha Trang sau sóng lớn.",
+        "Hiện tượng này gây nguy hiểm cho người đi biển."
+      ],
+      "url": "https://vnexpress.net/hai-khoi-sat-hoen-gi-nghi-la-xac-tau-dam-lo-tren-bai-bien-nha-trang-5161096.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/1798446519933a53494b8c170c54cf-4759-9328-1798446947.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7Z6ikw-fLpwe_JrFhD0sag"
+    },
+    {
+      "id": "vn-cdbbb6ffa763",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:06",
+      "title": "Vinpack và hành trình đưa bao bì Việt ra thế giới",
+      "topic": "Kinh tế",
+      "summary": [
+        "Vinpack phát triển từ sản xuất túi ni lông trong nước thành nhà sản xuất bao bì quốc tế.",
+        "Sản phẩm 'made in Vietnam' đã được đưa sang các thị trường lớn như Mỹ, Nhật Bản, Hàn Quốc và Úc."
+      ],
+      "url": "https://thanhnien.vn/vinpack-va-hanh-trinh-dua-bao-bi-viet-ra-the-gioi-185261228151259479.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/thumb-picture4-17984452163611169272849-17984452197522038329079.png"
+    },
+    {
+      "id": "vn-477f2c8c6610",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "15:00",
+      "title": "Phó thủ tướng yêu cầu truy dòng tiền hàng giả online",
+      "topic": "Pháp luật",
+      "summary": [
+        "Phó thủ tướng Thường trực Phạm Gia Túc yêu cầu truy dòng tiền để triệt phá hàng giả online.",
+        "Cần làm rõ trách nhiệm của sàn thương mại điện tử, bên thanh toán và đơn vị vận chuyển."
+      ],
+      "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-truy-dong-tien-hang-gia-online-5161051.html",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm31-wm31-base641798437823889269403-3520-8109-1798443188.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=tl7kDPhLq61C8qwjBwceJA"
+    },
+    {
+      "id": "vn-41ce90bce8e1",
+      "region": "vn",
+      "source": "VnExpress",
+      "time": "15:00",
+      "title": "5 thiết bị có công nghệ hiển thị tương tác ấn tượng",
+      "topic": "Khoa học - Công nghệ",
+      "summary": [
+        "Cuộc đua Sản phẩm tôi yêu 2026 bước vào giai đoạn bình chọn cuối cùng.",
+        "Danh sách gồm 5 mẫu thiết bị sở hữu công nghệ hiển thị tương tác ấn tượng."
+      ],
+      "url": "https://vnexpress.net/5-thiet-bi-co-cong-nghe-hien-thi-tuong-tac-an-tuong-5159503.html",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/wafx-p-l-perspective-black-179-5609-8210-1798044564.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Aq5i0DobQKqQUDdS2TWXvw"
+    },
+    {
       "id": "vn-ac5e9e96dbe9",
       "region": "vn",
       "source": "Tuổi Trẻ",
-      "time": "22:00",
+      "time": "15:00",
       "title": "Khi nhà máy mở cửa với người tiêu dùng",
       "topic": "Kinh tế",
       "summary": [
-        "Công nghệ sản xuất, hiệu quả sử dụng nguyên liệu và năng lượng là yếu tố cạnh tranh mới.",
-        "Khả năng kết nối thị trường và mở cửa với người tiêu dùng ngày càng quan trọng."
+        "Năng lực cạnh tranh của doanh nghiệp phụ thuộc vào công nghệ và hiệu quả sử dụng năng lượng.",
+        "Việc mở cửa nhà máy giúp người tiêu dùng hiểu rõ hơn về quy trình sản xuất và nguyên liệu."
       ],
       "url": "https://tuoitre.vn/khi-nha-may-mo-cua-voi-nguoi-tieu-dung-100261228114031754.htm",
       "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/photo-1798430700191-17984307010631967047251-95-294-983-1715-crop-17984307480661159250382.jpeg"
@@ -19,687 +551,155 @@
       "id": "vn-330fc64acdd7",
       "region": "vn",
       "source": "Tuổi Trẻ",
-      "time": "22:00",
+      "time": "15:00",
       "title": "Khám phá ‘chất lái’ của Jaecoo J5 SHS-H qua cung đường cao nguyên",
-      "topic": "Khoa học - Công nghệ",
+      "topic": "Đời sống",
       "summary": [
-        "Hành trình Jaecoo J5 Xmas Trip đi qua các cung đường đèo dốc vùng cao nguyên.",
-        "Người tham gia được trải nghiệm khả năng vận hành của mẫu SUV hybrid Jaecoo J5 SHS-H."
+        "Hành trình Jaecoo J5 Xmas Trip diễn ra qua các cung đường đèo dốc vùng cao nguyên.",
+        "Giúp người tham gia trải nghiệm khả năng vận hành của SUV hybrid Jaecoo J5 SHS-H."
       ],
       "url": "https://tuoitre.vn/kham-pha-chat-lai-cua-jaecoo-j5-shs-h-qua-cung-duong-cao-nguyen-100261225165353346.htm",
       "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/25/photo-1798192232272-17981922324911440098077.jpeg"
     },
     {
+      "id": "vn-ac245fda23c5",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "15:00",
+      "title": "Phát triển kinh tế du lịch Đồng bằng sông Cửu Long từ giá trị văn hóa",
+      "topic": "Kinh tế",
+      "summary": [
+        "Phát triển kinh tế du lịch từ giá trị văn hóa.",
+        "Cần Thơ tận dụng thế mạnh vùng sông nước để tăng trưởng."
+      ],
+      "url": "https://thanhnien.vn/phat-trien-kinh-te-du-lich-dong-bang-song-cuu-long-tu-gia-tri-van-hoa-18526122814072715.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/image001-1798441268512458431092-0-0-894-1430-crop-17984412781411700116699.jpg"
+    },
+    {
+      "id": "vn-8391a168e4f3",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "14:59",
+      "title": "Tử vong do thuốc lá vượt tổng ca tử vong do tai nạn giao thông và HIV/AIDS",
+      "topic": "Sức khỏe",
+      "summary": [
+        "Khoảng 100.000 ca tử vong liên quan thuốc lá mỗi năm.",
+        "Việc thực hiện cấm hút thuốc tại một số cơ sở chưa nghiêm."
+      ],
+      "url": "https://thanhnien.vn/tu-vong-do-thuoc-la-vuot-tong-ca-tu-vong-do-tai-nan-giao-thong-va-hiv-aids-185261228143100755.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/edit-thuoc-la-1-ng-san-1798441837546771991747-164-0-964-1280-crop-17984421284851841053670.jpeg"
+    },
+    {
       "id": "vn-1a1ad8e74b12",
       "region": "vn",
       "source": "Tuổi Trẻ",
-      "time": "21:58",
+      "time": "14:58",
       "title": "Canada: Cảnh báo tráo hành lý tại sân bay, hành khách vô tội dính đường dây buôn lậu ma túy",
       "topic": "Pháp luật",
       "summary": [
-        "Cảnh báo tình trạng tráo hành lý khiến hành khách vô tội dính đường dây buôn lậu ma túy.",
-        "Giới chức Canada ngăn chặn đường dây hoạt động nhiều năm tại sân bay Toronto Pearson."
+        "Cảnh báo tình trạng tráo hành lý tại sân bay Canada.",
+        "Giới chức nỗ lực ngăn chặn đường dây buôn lậu ma túy."
       ],
       "url": "https://tuoitre.vn/canada-canh-bao-trao-hanh-ly-tai-san-bay-hanh-khach-vo-toi-dinh-duong-day-buon-lau-ma-tuy-100261228133139738.htm",
       "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/trao-hanh-ly-tai-san-bay-khien-hanh-khach-vo-toi-gap-hoa-17984391947581454573092.png"
     },
     {
-      "id": "vn-62b4a76c710a",
+      "id": "vn-a3e5fa3a7c6f",
       "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:46",
-      "title": "10 ngày nữa thảm nhựa quốc lộ 1 trước Đại học Bách khoa Hà Nội, đủ mặt bằng sẽ huy động 6.000 công nhân",
-      "topic": "Xã hội",
-      "summary": [
-        "Khoảng 10 ngày nữa sẽ thảm nhựa đoạn đường gom quốc lộ 1 trước Đại học Bách khoa Hà Nội.",
-        "Khi đủ mặt bằng, nhà đầu tư sẽ huy động 6.000 công nhân thi công xuyên lễ, Tết."
-      ],
-      "url": "https://tuoitre.vn/10-ngay-nua-tham-nhua-quoc-lo-1-truoc-dai-hoc-bach-khoa-ha-noi-du-mat-bang-se-huy-dong-6000-cong-nhan-100261228140050208.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/bhnds-1798440594296207887803-0-189-1060-1885-crop-1798441360541875781305.jpg"
-    },
-    {
-      "id": "vn-a390963a4e22",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:45",
-      "title": "Hơn 100 công an vây bắt nghi phạm đâm người bán xe máy giữa bãi ngô rộng 100ha",
-      "topic": "Pháp luật",
-      "summary": [
-        "Hơn 100 công an vây bắt nghi phạm Duy giữa bãi ngô rộng 100ha.",
-        "Duy giả vờ mua hai xe máy rồi dùng dao tấn công chủ xe tại đoạn đường vắng."
-      ],
-      "url": "https://tuoitre.vn/hon-100-cong-an-vay-bat-nghi-pham-dam-nguoi-ban-xe-may-giua-bai-ngo-rong-100ha-100261228135333405.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/anh-man-hinh-2026-12-28-luc-134052-1798440158024355174470-32-177-1484-2501-crop-179844047336035543250-99-102-1250-1944-crop-17984441228821246005367.png"
-    },
-    {
-      "id": "vn-61fbb09ad626",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:43",
-      "title": "TP.HCM sáp nhập Trung tâm Y tế khu vực Hồ Tràm vào Bệnh viện Đa khoa Khu vực Thủ Đức từ 1-1-2027",
+      "source": "Thanh Niên",
+      "time": "14:54",
+      "title": "Chi phí tiền thuốc dưới 30% tổng chi cho khám chữa bệnh",
       "topic": "Sức khỏe",
       "summary": [
-        "Từ 1-1-2027, TP.HCM sáp nhập Trung tâm Y tế khu vực Hồ Tràm vào Bệnh viện Đa khoa Khu vực Thủ Đức.",
-        "Trung tâm Y tế khu vực Hồ Tràm sẽ trở thành cơ sở 2 của bệnh viện này."
+        "Tỷ lệ tiền thuốc giảm xuống dưới 30% tổng chi khám bệnh.",
+        "Công tác cung ứng thuốc cơ bản đáp ứng nhu cầu điều trị."
       ],
-      "url": "https://tuoitre.vn/tphcm-sap-nhap-trung-tam-y-te-khu-vuc-ho-tram-vao-benh-vien-da-khoa-khu-vuc-thu-duc-tu-1-1-2027-100261228141902571.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/bv-da-khoa-thu-duc-17984421182111815616757-15-106-1440-2386-crop-1798442130381444731808.png"
+      "url": "https://thanhnien.vn/chi-phi-tien-thuoc-duoi-30-tong-chi-cho-kham-chua-benh-185261228150343825.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/1-1798444861155335279366-0-0-900-1440-crop-17984448977931442482396.jpg"
     },
     {
-      "id": "vn-b87a735b7c0f",
+      "id": "vn-9a947cb8d6fd",
       "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:43",
-      "title": "KOL Hàn Quốc bị chỉ trích vì gian lận, chạy marathon nhanh hơn kỷ lục thế giới",
+      "source": "Thanh Niên",
+      "time": "14:48",
+      "title": "Mở cổng, báo tin giúp 'bà trùm' chạy bệnh án tâm thần trốn viện: 3 cựu bảo vệ kháng cáo",
+      "topic": "Pháp luật",
+      "summary": [
+        "Ba cựu bảo vệ kháng cáo sau bản án 2 năm tù.",
+        "Hành vi nhận tiền giúp bệnh nhân tâm thần trốn viện."
+      ],
+      "url": "https://thanhnien.vn/mo-cong-bao-tin-giup-ba-trum-chay-benh-an-tam-than-tron-vien-3-cuu-bao-ve-khang-cao-185261228144528943.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/avatar1798444019931-17984440207301609443813.png"
+    },
+    {
+      "id": "vn-2817fde14423",
+      "region": "vn",
+      "source": "Thanh Niên",
+      "time": "14:48",
+      "title": "Đinh Anh Hoàng giúp CAND - T&T thống trị bóng bàn nam các cây vợt xuất sắc",
       "topic": "Thể thao",
       "summary": [
-        "Một KOL Hàn Quốc bị chỉ trích vì gian lận khi chạy marathon (42,195km) nhanh hơn kỷ lục thế giới.",
-        "Thành tích khó tin của chân chạy phong trào này gây dậy sóng cộng đồng chạy bộ Hàn Quốc và Đài Bắc Trung Hoa."
+        "CAND - T&T thống trị bóng bàn nam toàn quốc 2026.",
+        "Đinh Anh Hoàng thi đấu xuất sắc góp công lớn vào chiến thắng."
       ],
-      "url": "https://tuoitre.vn/kol-han-quoc-bi-chi-trich-vi-gian-lan-chay-marathon-nhanh-hon-ki-luc-the-gioi-100261228141647782.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/runner-han-quoc-marathon-edit-no-text-17984440065411435523219-134-0-1734-2560-crop-1798444061441845831226.jpg"
+      "url": "https://thanhnien.vn/dinh-anh-hoang-giup-cand-tt-thong-tri-bong-ban-nam-cac-cay-vot-xuat-sac-185261228144146197.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/anh-hoang-17984434977352123354949-25-0-1305-2048-crop-17984436183821245472024.jpg"
     },
     {
-      "id": "vn-82a5d423f16b",
+      "id": "vn-8e5a491bdb39",
       "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:42",
-      "title": "Tăng lương từ 1-1-2027, tiền đóng bảo hiểm xã hội cũng thay đổi",
-      "topic": "Xã hội",
-      "summary": [
-        "Lương tối thiểu vùng sẽ tăng từ ngày 1-1-2027.",
-        "Tiền lương làm căn cứ đóng bảo hiểm xã hội của nhiều lao động được điều chỉnh theo."
-      ],
-      "url": "https://tuoitre.vn/tang-luong-tu-1-1-2027-tien-dong-bao-hiem-xa-hoi-cung-thay-doi-100261228131308849.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/baohiemxahoi1-1780196840730409778031-0-0-1600-2560-crop-1798438096799795594222.jpg"
-    },
-    {
-      "id": "vn-ef32e70955c1",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:38",
-      "title": "Săn sale cuối năm, tiết kiệm hay tiêu nhiều hơn?",
-      "topic": "Đời sống",
-      "summary": [
-        "Nhiều thương hiệu quốc tế giảm giá đến 70-75% dịp cuối năm, thu hút đông khách.",
-        "Người mua tranh thủ tiết kiệm cho nhiều tháng tới, nhưng nhiều người lại chi tiêu vượt dự kiến."
-      ],
-      "url": "https://tuoitre.vn/san-sale-cuoi-nam-tiet-kiem-hay-tieu-nhieu-hon-100261228121636647.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/img3271-2-17984345525031258905480-227-0-1827-2560-crop-17984347391561504734789.jpeg"
-    },
-    {
-      "id": "vn-7ebab1523aa7",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:35",
-      "title": "Nhà di động nổi, rộng như căn hộ, có cả sân thượng và phòng xông hơi",
-      "topic": "Đời sống",
-      "summary": [
-        "Mẫu nhà nổi L10 Floating House vừa làm nơi nghỉ dưỡng cố định, vừa di chuyển như thuyền.",
-        "Nhà rộng như căn hộ thông thường, có sân thượng và phòng xông hơi."
-      ],
-      "url": "https://tuoitre.vn/nha-di-dong-noi-rong-nhu-can-ho-co-ca-san-thuong-va-phong-xong-hoi-100261228141744536.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/nha-noi-l10-floating-house-1-1798441928870748436774-101-0-899-1276-crop-17984422135921070734338.jpg"
-    },
-    {
-      "id": "vn-8d951ce1d216",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:34",
-      "title": "Doanh số giao dịch thẻ tăng hơn gấp đôi, SHB nhận hai giải thưởng Mastercard",
+      "source": "Thanh Niên",
+      "time": "14:48",
+      "title": "Hưng Yên điểm danh loạt dự án nhà 'nợ khủng' tới gần 19.500 tỉ đồng",
       "topic": "Kinh tế",
       "summary": [
-        "Doanh số giao dịch thẻ tăng hơn gấp đôi giúp SHB nhận hai giải thưởng từ Mastercard.",
-        "Đây là năm thứ hai liên tiếp SHB nhận cú đúp giải thưởng này."
+        "Hưng Yên có 9 dự án bất động sản nợ thuế.",
+        "Tổng số tiền nợ thuế lên tới 19.490 tỉ đồng."
       ],
-      "url": "https://tuoitre.vn/doanh-so-giao-dich-the-tang-hon-gap-doi-shb-nhan-hai-giai-thuong-mastercard-100261228141853969.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/shb-17984391031072055423098-0-54-1080-1782-crop-17984417061061336770564.jpeg"
+      "url": "https://thanhnien.vn/hung-yen-diem-danh-loat-du-an-nha-no-khung-toi-gan-19500-ti-dong-18526122813444945.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/anh-man-hinh-2026-12-28-luc-134232-17984401976802139348191-469-0-1814-2152-crop-179844025091216856924.png"
     },
     {
-      "id": "vn-96ce2ecbf96d",
+      "id": "vn-f50768eeaee2",
       "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:30",
-      "title": "Từ dòng sông di sản đến bầu trời tương lai",
-      "topic": "Giải trí",
-      "summary": [
-        "Đại tiệc âm nhạc, ánh sáng và công nghệ sẽ diễn ra bên dòng sông Đồng Nai vào thời khắc chuyển giao năm mới.",
-        "Sự kiện nhằm lan tỏa niềm tự hào và khát vọng kiến tạo thành phố văn minh, hiện đại, kết nối toàn cầu."
-      ],
-      "url": "https://tuoitre.vn/tu-dong-song-di-san-den-bau-troi-tuong-lai-100261228140003365.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/kv-chuong-trinh-179844073473352346436-0-136-1440-2440-crop-17984408985511642844193.jpg"
-    },
-    {
-      "id": "vn-ca29da760a8b",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:29",
-      "title": "Tổng thống Trump tuyên bố Mỹ tấn công Cuba",
-      "topic": "Chính trị - Quân sự",
-      "summary": [
-        "Ngày 28-12, Tổng thống Mỹ Donald Trump tuyên bố Mỹ đã phát động cuộc tấn công nhằm vào Cuba.",
-        "Thông tin đang được Tuổi Trẻ Online tiếp tục cập nhật."
-      ],
-      "url": "https://tuoitre.vn/hang-tin-reuters-tong-thong-trump-tuyen-bo-my-tan-cong-cuba-100261218094344851.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/hanava-edit-17984435583991615431682-104-0-1704-2560-crop-17984436055801480240123.png"
-    },
-    {
-      "id": "vn-08098f22a5c8",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:14",
-      "title": "Thiếu tá công an tìm người bỏ quên túi tiền ở sân bay Chu Lai",
-      "topic": "Xã hội",
-      "summary": [
-        "Thiếu tá công an ở TP Đà Nẵng phát hiện túi xách bị bỏ quên tại sân bay Chu Lai.",
-        "Túi chứa giấy tờ tùy thân cùng hơn 14 triệu đồng tiền mặt và đang được tìm chủ nhân để trả lại."
-      ],
-      "url": "https://tuoitre.vn/thieu-ta-cong-an-tim-nguoi-bo-quen-tui-tien-o-san-bay-chu-lai-10026122813475673.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/nguoi-bo-quen-tui-tien-edit-resize-17984424273431210346798-526-432-1650-2228-crop-17984425389171655366336.jpg"
-    },
-    {
-      "id": "vn-3e5c7dd24c89",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:12",
-      "title": "Chủ tịch Cuba tuyên bố Cuba kiên quyết bảo vệ chủ quyền quốc gia",
-      "topic": "Chính trị - Quân sự",
-      "summary": [
-        "Chủ tịch Cuba Miguel Diaz-Canel Bermudez khẳng định Cuba luôn ủng hộ hòa bình và thúc đẩy sự hiểu biết giữa các quốc gia.",
-        "Tuy nhiên, Cuba sẽ kiên quyết bảo vệ chủ quyền và toàn vẹn lãnh thổ nếu bị tấn công."
-      ],
-      "url": "https://tuoitre.vn/chu-tich-cuba-tuyen-bo-cuba-kien-quyet-bao-ve-chu-quyen-quoc-gia-100261228131212203.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/1000021106-1798438195825369447645-30-0-1230-1920-crop-1798438240194246769910.jpg"
-    },
-    {
-      "id": "vn-af2c801bd315",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:11",
-      "title": "Chi 1.427 tỉ đồng cải tạo đường băng sân bay Đà Nẵng, dự kiến hoàn tất giữa năm 2027",
-      "topic": "Kinh tế",
-      "summary": [
-        "Đường băng dài hơn 3km tại sân bay Đà Nẵng được chi 1.427 tỉ đồng để cải tạo, dự kiến hoàn tất giữa năm 2027.",
-        "Việc thi công kéo dài nhiều tháng, trùng các dịp cao điểm du lịch nhằm nâng cao năng lực khai thác máy bay thân rộng."
-      ],
-      "url": "https://tuoitre.vn/chi-1427-ti-dong-cai-tao-duong-bang-san-bay-da-nang-du-kien-hoan-tat-giua-nam-2027-100261228125522434.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/h2-17984369078731080318418-0-0-1201-1921-crop-17984371357411287030260.png"
-    },
-    {
-      "id": "vn-66eb2f844a46",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:07",
-      "title": "29km quốc lộ 1 thiếu làn xe thô sơ, Đà Nẵng tiếp tục xin mở rộng",
-      "topic": "Xã hội",
-      "summary": [
-        "Đoạn quốc lộ 1 dài 29km chưa có làn xe thô sơ và chưa thể mở rộng do khó khăn về vốn.",
-        "Sở Xây dựng TP Đà Nẵng cho biết sẽ tiếp tục kiến nghị Bộ Xây dựng xem xét."
-      ],
-      "url": "https://tuoitre.vn/29km-quoc-lo-1-thieu-lan-xe-tho-so-da-nang-tiep-tuc-xin-mo-rong-100261228111935267.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/da-nang-quoc-lo-1-edit-17984420533541279000690-0-120-1525-2560-crop-17984421463851561056277.jpg"
-    },
-    {
-      "id": "vn-10f71f227678",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:03",
-      "title": "Đà Nẵng phát động kích cầu mua sắm Tết, dự trữ 500 tỉ đồng hàng hóa",
-      "topic": "Kinh tế",
-      "summary": [
-        "Sáng 28-12, Sở Công Thương TP Đà Nẵng phát động chương trình bình ổn thị trường, kích cầu mua sắm cuối năm 2026 và Tết Đinh Mùi 2027.",
-        "Chương trình diễn ra tại AEON MALL Đà Nẵng với lượng hàng hóa dự trữ 500 tỉ đồng."
-      ],
-      "url": "https://tuoitre.vn/da-nang-phat-dong-kich-cau-mua-sam-tet-du-tru-500-ti-dong-hang-hoa-100261228132006364.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/anh1-17984384049681580606868-187-0-1787-2560-crop-17984386246102026926563.jpg"
-    },
-    {
-      "id": "vn-b807a0898401",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "21:00",
-      "title": "Công nhân học bán hàng online: Biến chiếc điện thoại thành 'cần câu cơm' thứ hai",
-      "topic": "Đời sống",
-      "summary": [
-        "Khóa học miễn phí 'Bán hàng online từ con số 0' dành cho công nhân chính thức khởi động.",
-        "Khóa học thuộc chuỗi chương trình 'Thanh niên công nhân số 2027 - Bắt nhịp kinh doanh số'."
-      ],
-      "url": "https://tuoitre.vn/cong-nhan-hoc-ban-hang-online-bien-chiec-dien-thoai-thanh-can-cau-com-thu-hai-100261228112417976.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/cong-nhan-ban-hang-1798431005202787342038-274-1042-1223-2560-crop-17984353288261247360732.jpg"
-    },
-    {
-      "id": "vn-fed7a67bf50f",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:46",
-      "title": "Kỳ thủ 15 tuổi vượt qua Carlsen để đứng đầu Giải cờ nhanh thế giới",
-      "topic": "Thể thao",
-      "summary": [
-        "Tại Giải vô địch cờ nhanh thế giới 2026 (đêm 27-12), một kỳ thủ 15 tuổi vươn lên đứng đầu bảng xếp hạng sau vòng 9.",
-        "Kỳ thủ trẻ này xếp trên cả kỳ thủ số 1 thế giới Magnus Carlsen."
-      ],
-      "url": "https://tuoitre.vn/ky-thu-15-tuoi-vuot-qua-carlsen-de-dung-dau-giai-co-nhanh-the-gioi-100261228125809686.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/5573047148438fb533722k-1798437037921177087015-0-0-1280-2048-crop-17984372923971164925739.jpg"
-    },
-    {
-      "id": "vn-3ea4a5c5897f",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:45",
-      "title": "Sinh viên ĐH Duy Tân giành giải nhất và nhì cuộc thi Nói tiếng Hàn 2026",
-      "topic": "Giáo dục",
-      "summary": [
-        "Hai sinh viên ĐH Duy Tân giành giải nhất và nhì Cuộc thi Nói tiếng Hàn 2026.",
-        "Trần Thị Tuyết Nhi và Trần Lệ Sang đạt giải ở bảng sinh viên chuyên ngành từ 2 năm trở lên."
-      ],
-      "url": "https://tuoitre.vn/sinh-vien-dh-duy-tan-gianh-giai-nhat-va-nhi-cuoc-thi-noi-tieng-han-2026-100261228115818056.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/co-tro-1798433152653972965745-72-0-764-1107-crop-1798433579096688171351.png"
-    },
-    {
-      "id": "vn-c3739b3ceea4",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:43",
-      "title": "Lấy ý kiến nhân dân về đề nghị phong tặng danh hiệu ‘Anh hùng Lực lượng vũ trang nhân dân’ đối với nguyên Thủ tướng Nguyễn Tấn Dũng",
-      "topic": "Chính trị - Quân sự",
-      "summary": [
-        "UBND tỉnh An Giang lấy ý kiến nhân dân về đề nghị phong tặng danh hiệu cho nguyên Thủ tướng Nguyễn Tấn Dũng.",
-        "Danh hiệu đề nghị là Anh hùng Lực lượng vũ trang nhân dân trong thời kỳ kháng chiến."
-      ],
-      "url": "https://tuoitre.vn/lay-y-kien-nhan-dan-ve-danh-hieu-anh-hung-luc-luong-vu-trang-nhan-dan-trong-thoi-ky-khang-chien-doi-voi-nguyen-thu-tuong-nguyen-tan-dung-100261228131136428.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/nguyen-tan-dung-edit-17984408513871900569933-0-111-1452-2434-crop-17984409339141962528812.jpg"
-    },
-    {
-      "id": "vn-40e47f888467",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:25",
-      "title": "Tinh gọn bộ máy năm 2026: Các bộ, ngành đã cắt giảm bao nhiêu tổ chức, đơn vị?",
-      "topic": "Chính trị - Quân sự",
-      "summary": [
-        "Năm 2026, các bộ, cơ quan ngang bộ tiếp tục rà soát, cắt giảm đầu mối bên trong.",
-        "Thống kê bước đầu nhận diện 5.353 công việc có thể cắt giảm, thay thế."
-      ],
-      "url": "https://tuoitre.vn/tinh-gon-bo-may-nam-2026-cac-bo-nganh-da-cat-giam-bao-nhieu-to-chuc-don-vi-100261228122610233.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/cong-chuc-17918546050992015326272-106-0-1706-2560-crop-17984347456362040870825.jpg"
-    },
-    {
-      "id": "vn-6165a1882eb2",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:19",
-      "title": "Singapore truy tố công ty liên quan bà Alice Huang trong vụ án tuồn 576 máy chủ chứa chip Nvidia",
-      "topic": "Pháp luật",
-      "summary": [
-        "Singapore truy tố công ty Megaspeed liên quan bà Alice Huang.",
-        "Cáo buộc tiếp tay chuyển giao trái phép 576 máy chủ chứa chip Nvidia."
-      ],
-      "url": "https://tuoitre.vn/singapore-truy-to-cong-ty-lien-quan-ba-alice-huang-trong-vu-an-tuon-576-may-chu-chua-chip-nvidia-100261228120649081.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/000d6zd2ke11zon-1798433724197423919914-0-0-467-747-crop-17984339678501326510720.jpg"
-    },
-    {
-      "id": "vn-00543d155cdd",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:17",
-      "title": "Cuốn truyện bị đốt, Tiếng hò sông Hậu, Tô Ánh Nguyệt... vở nào sẽ có Mai Vàng?",
-      "topic": "Giải trí",
-      "summary": [
-        "Hạng mục Vở diễn được yêu thích của giải Mai Vàng năm nay có đề tài đa dạng.",
-        "Các vở như Cuốn truyện bị đốt, Tiếng hò sông Hậu, Tô Ánh Nguyệt đang được chú ý ở chặng cuối."
-      ],
-      "url": "https://tuoitre.vn/cuon-truyen-bi-dot-tieng-ho-song-hau-to-anh-nguyet-vo-nao-se-co-mai-vang-100261228121742255.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/toanhnguyet-17984338479381731152884-112-274-1347-2250-crop-1798434651148359988154.jpg"
-    },
-    {
-      "id": "vn-60e0755ee5a8",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:17",
-      "title": "'Thủ phủ trái cây' Lục Ngạn vượt rét, gom cam, quýt sim chuyển đi cả nước trước Tết",
-      "topic": "Đời sống",
-      "summary": [
-        "Nông dân xã Lục Ngạn vượt rét đậm miền Bắc thu hoạch cam, quýt sim trước Tết.",
-        "Trái cây được đóng thùng gửi khách cả nước, gồm đơn hàng vào TP.HCM, Đồng Nai."
-      ],
-      "url": "https://tuoitre.vn/thu-phu-trai-cay-luc-ngan-vuot-ret-gom-cam-quyt-sim-chuyen-di-ca-nuoc-truoc-tet-100261228075129701.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/dscf1721-17984328598471209489043-68-117-1542-2475-crop-17984343651161370770595.jpg"
-    },
-    {
-      "id": "vn-849d378d4c51",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:11",
-      "title": "Bộ Nội vụ trả lời về chế độ với người làm việc tại các hội do Đảng, Nhà nước giao nhiệm vụ",
-      "topic": "Chính trị - Quân sự",
-      "summary": [
-        "Bộ Nội vụ tham mưu hoàn thiện dự thảo sửa đổi, bổ sung Nghị định 126 về quản lý hội.",
-        "Nội dung bao gồm chế độ, chính sách với người làm việc tại hội do Đảng, Nhà nước giao nhiệm vụ."
-      ],
-      "url": "https://tuoitre.vn/bo-noi-vu-tra-loi-ve-che-do-voi-nguoi-lam-viec-tai-cac-hoi-do-dang-nha-nuoc-giao-nhiem-vu-100261228113852264.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/nguoi-khong-chuyen-trach-cap-xa-nghi-che-do-154-o-da-nang-le-trung-2026-06-23-4-17821920786611294238459-44-0-932-1420-crop-1798436190658759079077.jpg"
-    },
-    {
-      "id": "vn-ac691fb0034e",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:09",
-      "title": "Phùng Khánh Linh, Dangrangto, buitruonglinh cùng nhiều gen Z 'khuấy đảo' nhạc Việt năm 2026",
-      "topic": "Giải trí",
-      "summary": [
-        "Phùng Khánh Linh, Dangrangto, buitruonglinh cùng nhiều nghệ sĩ gen Z ghi dấu ấn nhạc Việt năm 2026.",
-        "Bên cạnh đó còn có những tên tuổi quen thuộc như HIEUTHUHAI, Quang Hùng MasterD, Phương Mỹ Chi, RHYDER."
-      ],
-      "url": "https://tuoitre.vn/phung-khanh-linh-dangrangto-buitruonglinh-cung-nhieu-gen-z-khuay-dao-nhac-viet-nam-2026-100261227204806963.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/27/geminigeneratedimage36c54e134ff304d5-1798377242317472787539-140-0-780-1024-crop-17983777479542031670572.png"
-    },
-    {
-      "id": "vn-164fdabb704c",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:08",
-      "title": "Trực thăng nhỏ bằng đầu ngón tay có thể nâng vật nặng gấp 4 lần trọng lượng",
+      "source": "Thanh Niên",
+      "time": "14:47",
+      "title": "Lộ thời điểm Apple trình làng iPhone 18 bản tiêu chuẩn",
       "topic": "Khoa học - Công nghệ",
       "summary": [
-        "Các nhà nghiên cứu Mỹ chế tạo trực thăng nhỏ bằng đầu ngón tay.",
-        "Thiết bị có thể nâng vật nặng gấp 4 lần trọng lượng, hướng tới tự mang pin và cảm biến."
+        "Rò rỉ thời điểm ra mắt iPhone 18.",
+        "Apple dự kiến giới thiệu thêm hai mẫu iPhone mới."
       ],
-      "url": "https://tuoitre.vn/truc-thang-nho-bang-dau-ngon-tay-co-the-nang-vat-nang-gap-4-lan-trong-luong-100261228115527431.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/01-coin-copter-dau-ngon-tay-17984333684871513381258-37-0-1287-2000-crop-17984336287681472859815.jpg"
+      "url": "https://thanhnien.vn/lo-thoi-diem-apple-trinh-lang-iphone-18-ban-tieu-chuan-18526122814190711.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/1-17984420896901711477465-16-0-654-1020-crop-17984421575711923085843.jpg"
     },
     {
-      "id": "vn-880a4cc096d1",
+      "id": "vn-c37534b47ea6",
       "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:05",
-      "title": "Chuyển từ trường tư sang trường công lớp 10: Bộ GD-ĐT bác đề xuất của Quảng Trị",
-      "topic": "Giáo dục",
-      "summary": [
-        "Bộ GD-ĐT bác đề xuất của Sở GD-ĐT Quảng Trị về chuyển trường tư sang công lớp 10.",
-        "Quảng Trị từng đề nghị việc chuyển trường phải qua Sở thẩm định và bắt buộc trùng tổ hợp môn."
-      ],
-      "url": "https://tuoitre.vn/chuyen-tu-truong-tu-sang-truong-cong-lop-10-bo-gd-dt-bac-de-xuat-cua-quang-tri-100261228104054061.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/z7880736742300b91fe54dcbc5ea844423f96e1219db73-17984281718131766023215-99-207-1396-2282-crop-1798428229823533987723.jpg"
-    },
-    {
-      "id": "vn-87446f19e118",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:01",
-      "title": "Tổng thống Nga Putin: 'Giữa tôi và Tổng thống Trump có sự ăn ý nhất định'",
+      "source": "Thanh Niên",
+      "time": "14:47",
+      "title": "Giáo sư hóa học đắc cử tổng thống Serbia",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Tổng thống Putin tin tưởng Tổng thống Trump.",
-        "Kỳ vọng hợp tác song phương đạt kết quả tích cực."
+        "Giáo sư hóa học Radomir Saicic đắc cử tổng thống Serbia.",
+        "Cuộc bầu cử diễn ra trong bối cảnh bị đối lập tẩy chay."
       ],
-      "url": "https://tuoitre.vn/tong-thong-nga-putin-giua-toi-va-tong-thong-trump-co-su-an-y-nhat-dinh-100261228114921616.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/putin-17968836449511926772088-79-0-1354-2040-crop-17984318153281916428271.png"
+      "url": "https://thanhnien.vn/giao-su-hoa-hoc-dac-cu-tong-thong-serbia-185261228133928557.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/avatar1798444069933-1798444070751841517372.png"
     },
     {
-      "id": "vn-00b80a0867e7",
+      "id": "vn-edc6840d537f",
       "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "20:00",
-      "title": "Tọa độ đón đầu chu kỳ hạ tầng 2027 - 2029 khu vực phía Đông TP.HCM",
-      "topic": "Kinh tế",
-      "summary": [
-        "Giai đoạn 2027-2029 là thời điểm hoàn thiện hạ tầng phía Đông TP.HCM.",
-        "Dự án khu đô thị tại đây thu hút nhà đầu tư nhờ tiện ích thực."
-      ],
-      "url": "https://tuoitre.vn/toa-do-don-dau-chu-ky-ha-tang-2027-2029-khu-vuc-phia-dong-tphcm-100261228122518222.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/dji202503190705550011dgoku-1-resize-1798434848297317251440-0-0-1527-2443-crop-17984350195911934710369.jpg"
-    },
-    {
-      "id": "vn-2bc891eb3031",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:59",
-      "title": "Khánh thành Trường tiểu học Lê Hữu Trác với 30 phòng học ở Bình Hưng Hòa",
-      "topic": "Giáo dục",
-      "summary": [
-        "Khánh thành Trường tiểu học Lê Hữu Trác tại TP.HCM.",
-        "Trường có 30 phòng học, phục vụ khoảng 1.050 học sinh."
-      ],
-      "url": "https://tuoitre.vn/khanh-thanh-truong-tieu-hoc-le-huu-trac-voi-30-phong-hoc-o-binh-hung-hoa-1002612281240309.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/edit-khanh-thanh-6-179843608081227907220-765-508-1652-1927-crop-17984361748811317603605.jpeg"
-    },
-    {
-      "id": "vn-5a294f0a0142",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:58",
-      "title": "CSGT TP.HCM khuyến cáo tài xế bỏ thói quen lái xe kiểu 'điền vào chỗ trống'",
-      "topic": "Pháp luật",
-      "summary": [
-        "Cảnh sát giao thông TP.HCM cảnh báo lái xe 'điền vào chỗ trống'.",
-        "Thói quen này tiềm ẩn nguy cơ cao gây tai nạn giao thông."
-      ],
-      "url": "https://tuoitre.vn/csgt-tphcm-khuyen-cao-tai-xe-bo-thoi-quen-lai-xe-kieu-dien-vao-cho-trong-100261228114256893.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/o-to-chuyen-lan-au-1798431888265638419167-105-354-684-1280-crop-1798432838004303535187.jpg"
-    },
-    {
-      "id": "vn-166b881a3a03",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:47",
-      "title": "Thanh tra Chính phủ phát hiện hàng trăm giấy tờ quan trắc môi trường giả, chuyển điều tra 9 đơn vị",
-      "topic": "Pháp luật",
-      "summary": [
-        "Thanh tra Chính phủ phát hiện 718 hồ sơ quan trắc môi trường giả.",
-        "Đã chuyển điều tra 9 đơn vị liên quan đến hành vi sai phạm."
-      ],
-      "url": "https://tuoitre.vn/thanh-tra-chinh-phu-phat-hien-hang-tram-giay-to-quan-trac-moi-truong-gia-chuyen-dieu-tra-9-don-vi-100261228122108697.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/quan-trac-moi-truong-3-edit-4-1798438080002402239520-0-168-1295-2240-crop-1798438144121717189122.jpg"
-    },
-    {
-      "id": "vn-50ce3d6ddf5a",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:26",
-      "title": "Dự án thương hiệu Trump ở Hưng Yên dự kiến nộp gần 12.000 tỉ đồng tiền sử dụng đất",
-      "topic": "Kinh tế",
-      "summary": [
-        "Dự án Trump International Hưng Yên dự kiến đóng tiền sử dụng đất.",
-        "Số tiền dự kiến khoảng 11.960 tỉ đồng."
-      ],
-      "url": "https://tuoitre.vn/du-an-thuong-hieu-trump-o-hung-yen-du-kien-nop-gan-12000-ti-dong-tien-su-dung-dat-100261228114152494.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/du-an-trump-hung-yen-edit-17984402776231019395215-101-0-1701-2560-crop-1798440378258306442870.png"
-    },
-    {
-      "id": "vn-3cffafec5afe",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:07",
-      "title": "Xót xa nữ sinh lớp 11 lần lượt mất cha, ông và bà nội",
-      "topic": "Xã hội",
-      "summary": [
-        "Nữ sinh lớp 11 ở Nghệ An mất người thân trong thời gian ngắn.",
-        "Cộng đồng đang chung tay hỗ trợ em vượt qua nghịch cảnh."
-      ],
-      "url": "https://tuoitre.vn/xot-xa-nu-sinh-lop-11-lan-luot-mat-cha-ong-va-ba-noi-100261228110113706.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/2nu-sinh-mo-coi-17984302994231340363643-12-0-864-1363-crop-1798430383181272192059.jpg"
-    },
-    {
-      "id": "vn-0d73a0d42bb6",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:03",
-      "title": "Những cái Tết truyền thống độc đáo ngoài Tết dương lịch",
-      "topic": "Đời sống",
-      "summary": [
-        "Nhiều quốc gia có Tết truyền thống dựa theo lịch riêng.",
-        "Ví dụ như Tết Nguyên đán, Songkran hay lễ Nyepi ở Bali."
-      ],
-      "url": "https://tuoitre.vn/nhung-cai-tet-truyen-thong-doc-dao-ngoai-tet-duong-lich-100261227231048551.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/27/anhminhhoatet-17983878101631916498437-16-0-976-1536-crop-17983878654491534696252.png"
-    },
-    {
-      "id": "vn-a842ac6ef540",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "19:02",
-      "title": "Sóng lớn đánh vào bờ biển Nha Trang, cảnh báo người dân không nên lại gần",
-      "topic": "Xã hội",
-      "summary": [
-        "Sóng lớn liên tục đánh vào bờ kè biển Nha Trang.",
-        "Cảnh báo người dân không đến gần khu vực nguy hiểm."
-      ],
-      "url": "https://tuoitre.vn/song-lon-danh-vao-bo-bien-nha-trang-canh-bao-nguoi-dan-khong-nen-lai-gan-100261228113317739.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/lv0202612280927101-17984318601441496740365-27-0-436-654-crop-179843213611438670939.gif"
-    },
-    {
-      "id": "vn-3f4f9e549e02",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:53",
-      "title": "Trấn Thành và Hari Won mặc gì để đẹp đôi từ đời thường đến thảm đỏ?",
-      "topic": "Giải trí",
-      "summary": [
-        "Trấn Thành và Hari Won phối đồ thời trang tinh tế.",
-        "Cả hai ưu tiên chọn bảng màu và chất liệu đồng điệu."
-      ],
-      "url": "https://tuoitre.vn/tran-thanh-va-hari-won-mac-gi-de-dep-doi-tu-doi-thuong-den-tham-do-100261228110342301.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/96839740520823161231552114658491015864558419npng-1798429367322936981173-251-0-1165-1463-crop-17984301139511942847883.jpeg"
-    },
-    {
-      "id": "vn-40200b6ef252",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:50",
-      "title": "Việt Nam đặt mục tiêu làm chủ công nghệ sản xuất nguyên liệu làm thuốc, giảm phụ thuộc nguồn nhập khẩu",
-      "topic": "Khoa học - Công nghệ",
-      "summary": [
-        "Việt Nam đặt mục tiêu đáp ứng 20% nguyên liệu làm thuốc nội địa vào năm 2030.",
-        "Giảm phụ thuộc vào nguồn cung nhập khẩu thuốc."
-      ],
-      "url": "https://tuoitre.vn/viet-nam-dat-muc-tieu-lam-chu-cong-nghe-san-xuat-nguyen-lieu-lam-thuoc-giam-phu-thuoc-nguon-nhap-khau-100261227085052435.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/27/anh-man-hinh-2026-12-27-luc-084427-1798335874475601904880-41-0-696-1048-crop-179833606472940930997.png"
-    },
-    {
-      "id": "vn-29809a1363d9",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:49",
-      "title": "Khơi thông nội lực hay nhập khẩu lao động phổ thông?",
-      "topic": "Kinh tế",
-      "summary": [
-        "Tranh luận về việc nhập khẩu lao động phổ thông.",
-        "Ảnh hưởng đến an ninh quốc gia và đổi mới mô hình tăng trưởng."
-      ],
-      "url": "https://tuoitre.vn/khoi-thong-noi-luc-hay-nhap-khau-lao-dong-pho-thong-100261228094924431.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/27004-17921983849571111404112-17984265246011158460700-0-12-447-727-crop-1798426566364798096096.png"
-    },
-    {
-      "id": "vn-060269b9d1be",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:45",
-      "title": "Avengers: Doomsday giúp Disney lập kỷ lục chưa từng có trong năm 2026",
-      "topic": "Giải trí",
-      "summary": [
-        "Avengers: Doomsday giúp Disney đạt doanh thu toàn cầu năm 2026.",
-        "Disney là hãng phim đầu tiên vượt mốc 6 tỉ USD doanh thu."
-      ],
-      "url": "https://tuoitre.vn/avengers-doomsday-giup-disney-lap-ky-luc-chua-tung-co-trong-nam-2026-100261228092145032.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/avengers-doomsday-edit-1798433389790762604598-0-205-1442-2512-crop-1798433450432547069870.jpg"
-    },
-    {
-      "id": "vn-9cb0b52aa686",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:39",
-      "title": "Ba bảo vệ nhận 400.000 đồng mở cổng cho 'bà trùm ma túy' Mai Anh kháng cáo bản án 2 năm tù",
-      "topic": "Pháp luật",
-      "summary": [
-        "Ba bảo vệ nhận 400.000 đồng mở cổng cho trùm ma túy trốn ra ngoài.",
-        "Các bị cáo kháng cáo xin giảm nhẹ mức án 2 năm tù."
-      ],
-      "url": "https://tuoitre.vn/ba-bao-ve-nhan-400000-dong-mo-cong-cho-ba-trum-ma-tuy-mai-anh-khang-cao-ban-an-2-nam-tu-100261228105514266.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/img-2669-17984281703101081821295-0-70-1113-1851-crop-17984281836181694046559-37-0-963-1482-crop-17984328954091834690906-0-27-909-1482-crop-17984332038612079616002.jpg"
-    },
-    {
-      "id": "vn-7752e45ff345",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:35",
-      "title": "HoSE chính thức quy tụ 712 cổ phiếu, vốn hóa thị trường tương đương 63% GDP",
-      "topic": "Kinh tế",
-      "summary": [
-        "HoSE tiếp nhận 299 cổ phiếu, quy tụ 712 mã giao dịch.",
-        "Vốn hóa thị trường đạt 8,11 triệu tỉ đồng, tương đương 63% GDP."
-      ],
-      "url": "https://tuoitre.vn/hose-chinh-thuc-quy-tu-712-co-phieu-von-hoa-thi-truong-tuong-duong-63-gdp-100261228110357321.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/179842966105117722715626951712632707197628751407286a6101f6ecf82a46d6ac852c904a03169-17984303654341852215821-31-32-784-1237-crop-17984303808421672438997.jpg"
-    },
-    {
-      "id": "vn-cae05f567b90",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:34",
-      "title": "Xử lý người hút thuốc trong khuôn viên bệnh viện và hỗ trợ họ cai nghiện",
-      "topic": "Sức khỏe",
-      "summary": [
-        "Bộ Y tế yêu cầu kiểm tra, xử lý hành vi hút thuốc trong bệnh viện.",
-        "Tăng cường sàng lọc và hỗ trợ cai nghiện thuốc lá cho người bệnh."
-      ],
-      "url": "https://tuoitre.vn/xu-ly-nguoi-hut-thuoc-trong-khuon-vien-benh-vien-va-ho-tro-ho-cai-nghien-100261228111954841.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/1-1734140655695495684756-24-0-437-661-crop-17984314575951812837448.jpg"
-    },
-    {
-      "id": "vn-76267d1f9a02",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:32",
-      "title": "Cả nước gần đạt mục tiêu 1 triệu căn nhà ở xã hội, người dân vẫn khó mua",
-      "topic": "Xã hội",
-      "summary": [
-        "Cả nước đạt 93,8% mục tiêu 1 triệu căn nhà ở xã hội.",
-        "Người dân vẫn khó tiếp cận nhà ở tại các đô thị lớn."
-      ],
-      "url": "https://tuoitre.vn/ca-nuoc-gan-dat-muc-tieu-1-trieu-can-nha-o-xa-hoi-nguoi-dan-van-kho-mua-10026122708141721.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/27/nha-o-xa-hoi-2-17955755216491589191790-318-0-1918-2560-crop-1798333979181453393131.jpg"
-    },
-    {
-      "id": "vn-0677b29e0014",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:31",
-      "title": "TP.HCM công bố cấu trúc đề thi lớp 10 năm học 2027-2028",
-      "topic": "Giáo dục",
-      "summary": [
-        "TP.HCM công bố cấu trúc đề thi vào lớp 10.",
-        "Áp dụng cho năm học 2027-2028."
-      ],
-      "url": "https://tuoitre.vn/tphcm-cong-bo-cau-truc-de-thi-lop-10-nam-hoc-2027-2028-100261228111737782.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/thi-lop-10-edit-17984330280551926304508-136-0-1736-2560-crop-1798433107875243575232.jpg"
-    },
-    {
-      "id": "vn-dd218d50cc17",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:26",
-      "title": "Tư lệnh Quân khu 7 - Trung tướng Lê Xuân Thế: 33 năm khắc khoải tìm hài cốt mẹ và mệnh lệnh tìm hài cốt cha anh",
+      "source": "Thanh Niên",
+      "time": "14:47",
+      "title": "Bangladesh tăng canh phòng biên giới trước ngày cựu thủ tướng lưu vong trở về",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Tư lệnh Quân khu 7 chia sẻ về việc tìm hài cốt liệt sĩ.",
-        "Nhấn mạnh ý nghĩa của nhiệm vụ quy tập hài cốt cha anh."
+        "Bangladesh tăng cường an ninh biên giới ngày 27.12.",
+        "Cựu Thủ tướng Sheikh Hasina dự kiến trở về nước."
       ],
-      "url": "https://tuoitre.vn/tu-lenh-quan-khu-7-trung-tuong-le-xuan-the-33-nam-khac-khoai-tim-hai-cot-me-va-menh-lenh-tim-hai-cot-cha-anh-10026122513205561.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/27/2-17983430971121181821511-63-69-1194-1878-crop-1798343163377566262979.png"
-    },
-    {
-      "id": "vn-4c655de99f07",
-      "region": "vn",
-      "source": "Tuổi Trẻ",
-      "time": "18:25",
-      "title": "Hòa Phát là thương hiệu thiết bị bếp Việt duy nhất vào chung kết Tech Awards 2026",
-      "topic": "Kinh tế",
-      "summary": [
-        "Hòa Phát vào chung kết Tech Awards 2026 hạng mục thiết bị bếp.",
-        "Là thương hiệu Việt duy nhất lọt vào top 5 đề cử."
-      ],
-      "url": "https://tuoitre.vn/hoa-phat-la-thuong-hieu-thiet-bi-bep-viet-duy-nhat-vao-chung-ket-tech-awards-2026-100261228091041474.htm",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/640/471584752817336320/2026/12/28/tech-awards-2026-17984237541251954802095-28-0-778-1200-crop-17984237638981765503696.jpg"
+      "url": "https://thanhnien.vn/bangladesh-tang-canh-phong-bien-gioi-truoc-ngay-cuu-thu-tuong-luu-vong-tro-ve-185261228130602097.htm",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/28/avatar1798443922784-1798443923586145634788.png"
     }
   ],
   "world": [
@@ -707,13 +707,13 @@
       "id": "world-00b3e1b238e3",
       "region": "world",
       "source": "NY Times",
-      "time": "16:42",
+      "time": "16:47",
       "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-      "titleVi": "Cập nhật trực tiếp: Trump tuyên bố Mỹ đã phát động cuộc tấn công quân sự vào Cuba",
+      "titleVi": "Cập nhật trực tiếp: Trump tuyên bố Mỹ đã tấn công quân sự vào Cuba",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Cuộc tấn công nhằm vào chương trình máyδ bay không người lái và tên lửa của Cuba.",
-        "Ông Trump khẳng định không có lực lượng bộ binh nào tham gia vào chiến dịch."
+        "Mỹ tấn công chương trình tên lửa và máy bay không người lái của Cuba.",
+        "Tổng thống Trump xác nhận không sử dụng bộ binh trong chiến dịch này."
       ],
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-articleLarge.jpg"
@@ -724,11 +724,11 @@
       "source": "BBC News",
       "time": "16:35",
       "title": "Five remarkable stories we heard this year - from surprise sisters to epic journeys",
-      "titleVi": "Năm câu chuyện đáng chú ý chúng ta đã nghe trong năm nay - từ những người chị em bất ngờ đến những hành trình hoành tráng",
-      "topic": "Giải trí",
+      "titleVi": "Năm câu chuyện đáng chú ý chúng tôi đã nghe trong năm nay",
+      "topic": "Đời sống",
       "summary": [
-        "Nhìn lại những câu chuyện về sự chiến thắng và niềm vui trên podcast của BBC trong năm nay.",
-        "Tổng hợp các câu chuyện truyền cảm hứng được khán giả lắng nghe."
+        "Nhìn lại những câu chuyện về niềm vui và sự chiến thắng.",
+        "Các nội dung được tổng hợp từ các kênh podcast của BBC."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/dbca/live/a4810570-97c0-11f1-9963-d1f200dff659.jpg"
@@ -739,11 +739,11 @@
       "source": "BBC News",
       "time": "16:26",
       "title": "Why has the US struck Cuba and what do we know so far?",
-      "titleVi": "Tại sao Mỹ tấn công Cuba và chúng ta biết gì cho đến nay?",
+      "titleVi": "Tại sao Mỹ tấn công Cuba và những gì chúng ta đã biết?",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Ông Trump cho biết Mỹ đã tấn công một cơ sở hải quân ở Havana.",
-        "Cuộc tấn công diễn ra sau nhiều ngày có đồn đoán về hành động quân sự."
+        "Mỹ tấn công cơ sở hải quân tại Havana.",
+        "Hành động quân sự diễn ra sau nhiều ngày đồn đoán."
       ],
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
@@ -754,11 +754,11 @@
       "source": "BBC News",
       "time": "16:25",
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "titleVi": "'Tôi không phải là cỡ 10!' - Quyền đổi trả quà Giáng sinh của bạn",
-      "topic": "Đời sống",
+      "titleVi": "'Tôi không mặc size 10!' - Quyền trả quà Giáng sinh của bạn",
+      "topic": "Pháp luật",
       "summary": [
-        "Người tiêu dùng có các quyền khác nhau để trả lại, đổi hoặc hoàn tiền.",
-        "Các cửa hàng thường nỗ lực nhiều hơn trong khoảng thời gian này trong năm."
+        "Người tiêu dùng có quyền trả hàng, đổi hàng hoặc hoàn tiền.",
+        "Các cửa hàng thường có chính sách linh hoạt hơn vào dịp cuối năm."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
@@ -769,11 +769,11 @@
       "source": "BBC News",
       "time": "16:09",
       "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-      "titleVi": "Bệnh gan liên quan đến rượu tăng mạnh ở những người trên 60 tuổi tại Anh, đòi hỏi nhiều chăm sóc y tế hơn",
+      "titleVi": "Bệnh gan do rượu tăng vọt ở người trên 60 tuổi tại Anh",
       "topic": "Sức khỏe",
       "summary": [
-        "Số ca điều trị ở nhóm tuổi này đã tăng hơn một phần ba kể từ trước đại dịch.",
-        "Dữ liệu được công bố theo phân tích mới của NHS."
+        "Số ca điều trị ở nhóm tuổi này tăng hơn 1/3 so với trước đại dịch.",
+        "Phân tích mới từ NHS cho thấy nhu cầu chăm sóc y tế tăng cao."
       ],
       "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
@@ -784,11 +784,11 @@
       "source": "Al Jazeera",
       "time": "16:06",
       "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "titleVi": "Đài Loan bác bỏ 'phát biểu sai lầm' sau khi ông Trump gọi đây là một phần của Trung Quốc",
+      "titleVi": "Đài Loan bác bỏ 'phát ngôn sai lệch' của Trump khi gọi đây là một phần của Trung Quốc",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Bộ Ngoại giao nhấn mạnh bản sắc của Đài Loan tách biệt với Trung Quốc.",
-        "Khẳng định 'sản xuất tại Đài Loan có nghĩa là sản xuất tại Đài Loan'."
+        "Bộ Ngoại giao Đài Loan khẳng định bản sắc riêng biệt.",
+        "Nhấn mạnh quan điểm 'sản xuất tại Đài Loan nghĩa là sản xuất tại Đài Loan'."
       ],
       "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2003-10-17T120000Z_946442326_PBEAHUOMODZ_RTRMADP_3_TAIPEI-1798442560.jpg?resize=770%2C513"
@@ -802,8 +802,8 @@
       "titleVi": "Sudan triệu hồi đại sứ tại Ethiopia khi căng thẳng biên giới leo thang",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Bộ trưởng Ngoại giao Sudan thông báo kế hoạch đóng cửa cửa khẩu biên giới Gallabat-Metema.",
-        "Động thái diễn ra do những lo ngại về an ninh."
+        "Sudan dự định đóng cửa cửa khẩu Gallabat-Metema.",
+        "Quyết định đưa ra do lo ngại về vấn đề an ninh."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798448082.jpg?resize=770%2C513&quality=80"
@@ -814,11 +814,11 @@
       "source": "NY Times",
       "time": "15:51",
       "title": "Here’s the latest.",
-      "titleVi": "Dưới đây là thông tin mới nhất.",
-      "topic": "Chính trị - Quân sự",
+      "titleVi": "Dưới đây là thông tin mới nhất",
+      "topic": "Xã hội",
       "summary": [
-        "Cung cấp các bản cập nhật tin tức mới nhất.",
-        "Không có thông tin chi tiết bổ sung được cung cấp."
+        "Cập nhật các tin tức nóng hổi trong ngày.",
+        "Cung cấp thông tin ngắn gọn về tình hình hiện tại."
       ],
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
       "image": null
@@ -829,11 +829,11 @@
       "source": "NY Times",
       "time": "15:47",
       "title": "Key Moments Leading to the U.S. Strike on Cuba",
-      "titleVi": "Những khoảnh khắc chính dẫn đến cuộc tấn công của Mỹ vào Cuba",
+      "titleVi": "Những thời khắc then chốt dẫn đến cuộc tấn công của Mỹ vào Cuba",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Trong năm qua, Tổng thống Trump và các trợ lý bày tỏ mong muốn thay đổi chính phủ Cuba.",
-        "Ý định này không được giữ bí mật trước khi chiến dịch diễn ra."
+        "Tổng thống Trump công khai mong muốn thay đổi chính phủ tại Cuba.",
+        "Ý định này đã được ông và các cộng sự thể hiện từ một năm trước."
       ],
       "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-timeline-us-pressure-kqbg/22int-cuba-live-timeline-us-pressure-kqbg-articleLarge.jpg"
@@ -844,11 +844,11 @@
       "source": "Al Jazeera",
       "time": "15:35",
       "title": "Smoke rises and explosions heard above Cuba after US strikes",
-      "titleVi": "Khói bốc lên và tiếng nổ được nghe thấy phía trên Cuba sau các cuộc không kích của Mỹ",
+      "titleVi": "Khói bốc lên và tiếng nổ lớn vang dội khắp Cuba sau đòn tấn công của Mỹ",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Khói bốc lên dày đặc tại khu vực sau các cuộc tấn công.",
-        "Tiếng nổ lớn đã được ghi nhận trên bầu trời Cuba."
+        "Khói đen bốc lên sau cuộc không kích của Mỹ.",
+        "Người dân nghe thấy nhiều tiếng nổ lớn tại Cuba."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cuba-1798446929.jpg?resize=770%2C513&quality=80"
@@ -859,11 +859,11 @@
       "source": "NY Times",
       "time": "15:31",
       "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-      "titleVi": "Đài Loan bác bỏ tuyên bố của ông Trump rằng hòn đảo này là một phần của Trung Quốc",
+      "titleVi": "Đài Loan bác bỏ tuyên bố của ông Trump cho rằng hòn đảo này thuộc Trung Quốc",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Đài Loan phản đối phát ngôn của Tổng thống Trump khi gọi hòn đảo này là Trung Quốc.",
-        "Ông Trump cảnh báo dự luật siết chặt bán chip AI tiên tiến cho Trung Quốc sẽ gây nguy hiểm."
+        "Ông Trump gọi Đài Loan là Trung Quốc khi thảo luận về chip AI.",
+        "Đài Loan phản đối khẳng định này từ phía ông Trump."
       ],
       "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-articleLarge.jpg"
@@ -874,11 +874,11 @@
       "source": "BBC News",
       "time": "15:29",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "titleVi": "Ông Trump tuyên bố sẽ không ký dự luật siết chặt xuất khẩu chip AI",
-      "topic": "Chính trị - Quân sự",
+      "titleVi": "Ông Trump tuyên bố sẽ không ký dự luật thắt chặt xuất khẩu chip AI",
+      "topic": "Kinh tế",
       "summary": [
-        "Ông Donald Trump cho rằng dự luật này sẽ làm tổn hại quan hệ Mỹ - Trung.",
-        "Dù không ký, ông vẫn cho phép dự luật tiếp tục được thông qua."
+        "Dự luật bị ông Trump đánh giá gây hại quan hệ Mỹ - Trung.",
+        "Dự luật sẽ tự động tiến triển dù ông Trump không ký."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
@@ -889,11 +889,11 @@
       "source": "NPR",
       "time": "15:20",
       "title": "Trump says U.S. launched 'precision strike' against Cuba",
-      "titleVi": "Ông Trump tuyên bố Mỹ đã thực hiện 'cuộc tấn công chính xác' nhằm vào Cuba",
+      "titleVi": "Ông Trump tuyên bố Mỹ thực hiện cuộc tấn công chính xác vào Cuba",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Mỹ đã không kích cơ sở quân sự và xưởng đóng tàu hải quân tại Cảng Havana.",
-        "Ông Trump khẳng định cuộc tấn công thành công hoàn toàn và phá hủy mọi vũ khí tấn công."
+        "Mỹ tấn công cơ sở quân sự và xưởng hải quân tại cảng Havana.",
+        "Ông Trump khẳng định cuộc tấn công thành công, phá hủy vũ khí tấn công."
       ],
       "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
       "image": null
@@ -907,8 +907,8 @@
       "titleVi": "Chính phủ mới của Serbia liệu có đối đầu với Nga?",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Cuộc bầu cử ngày Chủ nhật đã hoàn tất quá trình chuyển giao quyền lực, mở ra trật tự chính trị mới tại Serbia.",
-        "Cáo buộc Moscow đánh bom một nhà máy của Serbia sẽ là một trong những thách thức đầu tiên."
+        "Serbia vừa hoàn tất cuộc chuyển giao quyền lực chính trị.",
+        "Vụ ném bom nhà máy tại Serbia khiến Moscow bị cáo buộc liên đới."
       ],
       "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
       "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-articleLarge.jpg"
@@ -919,11 +919,11 @@
       "source": "NY Times",
       "time": "14:54",
       "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
-      "titleVi": "Các quan chức chính quyền Trump gây sức ép buộc lãnh đạo Cuba đi lưu vong",
+      "titleVi": "Các quan chức dưới thời ông Trump gây áp lực buộc lãnh đạo Cuba lưu vong",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Các quan chức dưới quyền ông Trump đang gây áp lực lên giới lãnh đạo Cuba.",
-        "Mục tiêu là buộc các nhà lãnh đạo Cuba phải sống lưu vong."
+        "Giới chức Mỹ gây sức ép lên các nhà lãnh đạo Cuba.",
+        "Mục tiêu là yêu cầu lãnh đạo Cuba phải rời khỏi đất nước."
       ],
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
       "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw-alert/10dc-cuba-intel-qmbw-alert-articleLarge.jpg"
@@ -934,11 +934,11 @@
       "source": "Al Jazeera",
       "time": "14:51",
       "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "titleVi": "Địa chấn chính trị: Serbia bầu giáo sư được sinh viên hậu thuẫn làm tổng thống",
+      "titleVi": "Địa chấn chính trị: Serbia bầu giáo sư được sinh viên ủng hộ làm Tổng thống",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Ứng cử viên chống tham nhũng Radomir Saicic đắc cử tổng thống Serbia.",
-        "Kết quả này chấm dứt thời gian nắm quyền lâu dài của ông Aleksandar Vucic."
+        "Ứng viên chống tham nhũng Radomir Saicic đắc cử Tổng thống.",
+        "Kết quả chấm dứt sự nắm quyền kéo dài của ông Aleksandar Vucic."
       ],
       "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=770%2C513"
@@ -949,11 +949,11 @@
       "source": "NY Times",
       "time": "14:37",
       "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
-      "titleVi": "Quá trình Mỹ tiếp quản nền kinh tế Cuba đã diễn ra trong nhiều tháng",
+      "titleVi": "Mỹ đã thâu tóm nền kinh tế Cuba trong nhiều tháng qua",
       "topic": "Kinh tế",
       "summary": [
-        "Mỹ đang thực hiện quá trình tiếp quản nền kinh tế Cuba.",
-        "Hoạt động này đã được tiến hành trong nhiều tháng qua."
+        "Quá trình Mỹ tiếp quản kinh tế Cuba đang diễn ra.",
+        "Sự thay đổi này đã kéo dài trong nhiều tháng."
       ],
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-articleLarge.jpg"
@@ -964,11 +964,11 @@
       "source": "BBC News",
       "time": "14:33",
       "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-      "titleVi": "Khuyến cáo phụ huynh thay thế màn hình bằng bóng và gậy để tránh khủng hoảng kỹ năng",
+      "titleVi": "Phụ huynh được khuyến cáo cho con rời màn hình để vận động",
       "topic": "Sức khỏe",
       "summary": [
-        "Phụ huynh được kêu gọi cho trẻ chơi thể thao thay vì dùng thiết bị điện tử.",
-        "Chuyên gia cảnh báo việc thiếu kỹ năng vận động có thể ảnh hưởng đến sức khỏe lâu dài của trẻ."
+        "Trẻ em thiếu kỹ năng vận động ảnh hưởng đến sức khỏe lâu dài.",
+        "Chuyên gia cảnh báo rủi ro về khủng hoảng kỹ năng ở trẻ."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg"
@@ -979,11 +979,11 @@
       "source": "BBC News",
       "time": "14:30",
       "title": "Calls for more work on long-term island wellbeing",
-      "titleVi": "Kêu gọi tăng cường các hoạt động vì sức khỏe lâu dài trên đảo",
+      "titleVi": "Kêu gọi tăng cường nỗ lực vì sự an lành dài hạn của hòn đảo",
       "topic": "Xã hội",
       "summary": [
-        "Có nhiều lời kêu gọi đẩy mạnh công tác chăm lo đời sống lâu dài cho người dân trên đảo.",
-        "Kate Wright dự kiến lắng nghe ý kiến từ nhiều cộng đồng trong khuôn khổ dự án Island of Longevity."
+        "Kate Wright triển khai chương trình làm việc với các cộng đồng.",
+        "Hoạt động này nằm trong dự án Island of Longevity."
       ],
       "url": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/a61f/live/38d4c600-fb06-11f1-a65e-c357c97eeb8b.jpg"
@@ -994,11 +994,11 @@
       "source": "Al Jazeera",
       "time": "14:21",
       "title": "Why Netanyahu needs chaos",
-      "titleVi": "Vì sao ông Netanyahu cần sự hỗn loạn?",
+      "titleVi": "Vì sao ông Netanyahu cần sự hỗn loạn",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Ông Netanyahu đang hướng tới việc tạo ra sự bất ổn chính trị.",
-        "Mục tiêu là lật đổ chính phủ mới nhưng không tổ chức bầu cử lại."
+        "Mục tiêu là lật đổ chính phủ mới.",
+        "Ông Netanyahu không muốn tổ chức bầu cử mới."
       ],
       "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T012811Z_508327381_RC2WFPALNHRW_RTRMADP_3_ISRAEL-PROTESTS-1798442346.jpg?resize=770%2C513"
@@ -1009,11 +1009,11 @@
       "source": "Al Jazeera",
       "time": "14:20",
       "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-      "titleVi": "Nghị sĩ Hezbollah nói vụ nổ nhà máy giày ở Beirut do cháy hóa chất",
+      "titleVi": "Nghị sĩ Hezbollah khẳng định vụ nổ nhà máy giày ở Beirut do cháy hóa chất",
       "topic": "Xã hội",
       "summary": [
-        "Nghị sĩ Hezbollah cho biết phản ứng hóa học tại nhà máy giày đã gây ra 3 vụ nổ.",
-        "Sự việc xảy ra tại khu vực Dahiyeh của Beirut."
+        "Vụ nổ xảy ra tại một nhà máy giày ở Dahiyeh, Beirut.",
+        "Nguyên nhân được xác định là do phản ứng hóa học gây cháy."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798442430.jpg?resize=770%2C513&quality=80"
@@ -1024,11 +1024,11 @@
       "source": "Al Jazeera",
       "time": "14:15",
       "title": "US strikes Cuba live: Trump announces Havana port attacks",
-      "titleVi": "Mỹ tấn công Cuba: Ông Trump thông báo các cuộc tấn công cảng Havana",
+      "titleVi": "Tổng thống Trump tuyên bố Mỹ tấn công Cuba",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Tổng thống Mỹ Donald Trump cho biết Mỹ đã phát động cuộc tấn công nhằm vào Cuba.",
-        "Ông Trump thông báo về các cuộc tấn công tại cảng Havana."
+        "Tổng thống Donald Trump xác nhận Mỹ đã thực hiện cuộc không kích vào Cuba.",
+        "Cuộc tấn công nhắm vào các cơ sở tại cảng Havana."
       ],
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3H88KE__v2__HighRes__TopshotCubaUsPoliticsAttack-1798446218.jpg?resize=770%2C513"
@@ -1039,11 +1039,11 @@
       "source": "BBC News",
       "time": "14:15",
       "title": "Japan executes man who stabbed 19 people in a care home",
-      "titleVi": "Nhật Bản tử hình kẻ đâm chết 19 người tại cơ sở chăm sóc",
+      "titleVi": "Nhật Bản thi hành án tử hình kẻ sát hại 19 người tại viện dưỡng lão",
       "topic": "Pháp luật",
       "summary": [
-        "Nhật Bản đã tử hình 2 người đàn ông, trong đó có kẻ đâm 19 người tại một cơ sở chăm sóc.",
-        "Đây là một trong những vụ thảm sát đẫm máu nhất tại quốc gia này."
+        "Nhật Bản đã thi hành án tử hình đối với hai phạm nhân.",
+        "Một trong hai người từng thực hiện vụ thảm sát tại viện dưỡng lão."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
@@ -1054,11 +1054,11 @@
       "source": "Al Jazeera",
       "time": "14:14",
       "title": "Trump says US launched strike against Cuba",
-      "titleVi": "Ông Trump nói Mỹ đã phát động cuộc tấn công nhằm vào Cuba",
+      "titleVi": "Ông Trump cho biết Mỹ đã phát động cuộc tấn công vào Cuba",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Tổng thống Mỹ cho biết cuộc tấn công đã phá hủy một cơ sở quân sự và một xưởng đóng tàu hải quân.",
-        "Các mục tiêu bị phá hủy nằm ở thủ đô Havana của Cuba."
+        "Cuộc tấn công phá hủy một cơ sở quân sự và xưởng đóng tàu hải quân.",
+        "Mục tiêu nằm tại thủ đô Havana của Cuba."
       ],
       "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798442344.jpg?resize=770%2C513"
@@ -1069,11 +1069,11 @@
       "source": "Al Jazeera",
       "time": "14:12",
       "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "titleVi": "Không kích của Israel làm gián đoạn bản tin trực tiếp ở miền đông Lebanon",
+      "titleVi": "Không quân Israel không kích ngay trong buổi đưa tin trực tiếp ở phía đông Lebanon",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Một cuộc không kích của Israel đã đánh trúng tòa nhà ở Nabi Sheet, miền đông Lebanon.",
-        "Vụ tấn công làm gián đoạn một bản tin truyền hình trực tiếp."
+        "Một tòa nhà tại Nabi Sheet, đông Lebanon bị Israel không kích.",
+        "Vụ nổ làm gián đoạn buổi phát sóng truyền hình trực tiếp."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798441888.jpg?resize=770%2C513&quality=80"
@@ -1087,8 +1087,8 @@
       "titleVi": "Cựu Thủ tướng Bangladesh Sheikh Hasina tới biên giới Ấn Độ",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Cựu Thủ tướng Bangladesh Sheikh Hasina đã có mặt tại biên giới Ấn Độ.",
-        "Thông tin ghi nhận sự di chuyển của bà tới khu vực biên giới này."
+        "Cựu Thủ tướng Sheikh Hasina đã có mặt tại khu vực biên giới Ấn Độ.",
+        "Bà rời khỏi Bangladesh trong bối cảnh bất ổn chính trị."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/hasina-1798441868.jpg?resize=770%2C513&quality=80"
@@ -1099,11 +1099,11 @@
       "source": "Al Jazeera",
       "time": "14:10",
       "title": "Glimmer of hope for Manchester United amid fan protests",
-      "titleVi": "Tia hy vọng cho Manchester United giữa làn sóng biểu tình của người hâm mộ",
+      "titleVi": "Tia hy vọng cho Manchester United giữa làn sóng biểu tình",
       "topic": "Thể thao",
       "summary": [
-        "Các nhóm biểu tình kêu gọi người hâm mộ Manchester United toàn cầu tẩy chay nhà tài trợ của câu lạc bộ.",
-        "Đội bóng Giải Ngoại hạng Anh vẫn có tia hy vọng giữa bối cảnh phản đối."
+        "Người hâm mộ toàn cầu kêu gọi tẩy chay các nhà tài trợ của CLB.",
+        "Manchester United đang đối mặt với làn sóng biểu tình mạnh mẽ."
       ],
       "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T160931Z_1777957150_UP1EMCR17QD3U_RTRMADP_3_SOCCER-ENGLAND-MUN-NFO-1798438411.jpg?resize=770%2C513"
@@ -1114,11 +1114,11 @@
       "source": "Al Jazeera",
       "time": "13:52",
       "title": "2026 was the year of protest; 2027 can be the year of solutions",
-      "titleVi": "Năm 2026 là năm của biểu tình; năm 2027 có thể là năm của giải pháp",
+      "titleVi": "2026 là năm của biểu tình, 2027 có thể là năm của giải pháp",
       "topic": "Xã hội",
       "summary": [
-        "Năm 2026 được nhận định là năm của biểu tình và năm 2027 có thể mang lại các giải pháp.",
-        "Các chính phủ cần hành động vượt ra ngoài việc đánh thuế người giàu và đầu tư vào dịch vụ xã hội."
+        "Chính phủ cần tìm kiếm các giải pháp vượt xa việc đánh thuế người giàu.",
+        "Cần tăng cường đầu tư vào các dịch vụ xã hội thiết yếu."
       ],
       "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T140634Z_672500573_RC22BPAJP87M_RTRMADP_3_FRANCE-PROTEST-1798440500.jpg?resize=770%2C513"
@@ -1129,11 +1129,11 @@
       "source": "NY Times",
       "time": "13:39",
       "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-      "titleVi": "Đảng của cựu lãnh đạo Bangladesh Sheikh Hasina nói bà tìm cách hồi hương từ nơi lưu vong",
+      "titleVi": "Đảng của cựu lãnh đạo Bangladesh Sheikh Hasina thông báo bà nỗ lực trở về từ lưu vong",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Bà Sheikh Hasina, người chạy sang Ấn Độ năm 2024 sau cuộc cách mạng do sinh viên dẫn đầu, đã tới một thị trấn biên giới vào thứ Hai.",
-        "Cựu lãnh đạo này đang đối mặt với án tử hình tại quê nhà."
+        "Bà Sheikh Hasina đã tới thị trấn biên giới vào thứ Hai.",
+        "Bà đang đối mặt với án tử hình tại quê nhà sau cuộc cách mạng năm 2024."
       ],
       "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-articleLarge.jpg"
@@ -1144,11 +1144,11 @@
       "source": "NPR",
       "time": "13:31",
       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "titleVi": "Singapore truy tố Megaspeed vì cáo buộc chuyển giao trái phép chip AI của Nvidia",
+      "titleVi": "Singapore buộc tội Megaspeed vì cáo buộc chuyển lậu chip AI của Nvidia",
       "topic": "Pháp luật",
       "summary": [
-        "Megaspeed International bị truy tố tại Singapore hôm thứ Hai vì cáo buộc mua bán gian lận và chuyển giao máy chủ chứa chip Nvidia.",
-        "Công ty này hiện đang là tâm điểm trong một cuộc điều tra của Mỹ liên quan đến Nvidia."
+        "Megaspeed International bị cáo buộc mua bán và chuyển lậu máy chủ chứa chip Nvidia.",
+        "Công ty này đang nằm trong cuộc điều tra của Hoa Kỳ."
       ],
       "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
       "image": null
@@ -1159,11 +1159,11 @@
       "source": "Al Jazeera",
       "time": "13:31",
       "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
-      "titleVi": "Người dân Paraguay sơ tán khỏi nhà ngập lụt khi nước sông dâng cao kỷ lục",
+      "titleVi": "Người dân Paraguay sơ tán vì nước sông dâng cao kỷ lục",
       "topic": "Xã hội",
       "summary": [
-        "Người dân tại Asuncion đang phải rời bỏ những ngôi nhà bị ngập lụt.",
-        "Sông Paraguay đã dâng vượt mức cao kỷ lục."
+        "Người dân Asuncion rời bỏ nhà cửa do lũ lụt.",
+        "Sông Paraguay đạt mực nước cao kỷ lục."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798439475.jpg?resize=770%2C513&quality=80"
@@ -1174,11 +1174,11 @@
       "source": "Sky News",
       "time": "13:25",
       "title": "'If she returns, she'll be executed': Ousted Bangladeshi leader warned about crossing border",
-      "titleVi": "'Nếu trở về, bà ấy sẽ bị tử hình': Cựu lãnh đạo Bangladesh bị cảnh báo về việc vượt biên",
+      "titleVi": "Cựu lãnh đạo Bangladesh bị đe dọa xử tử nếu trở về nước",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Công tố viên cảnh báo cựu Thủ tướng Bangladesh Sheikh Hasina sẽ bị tử hình nếu cố gắng trở về nước.",
-        "Lời cảnh báo được đưa ra liên quan đến ý định vượt biên về quê hương của bà."
+        "Công tố viên cảnh báo cựu Thủ tướng Sheikh Hasina về án tử hình.",
+        "Bà Hasina đang có ý định quay trở lại Bangladesh."
       ],
       "url": "https://news.sky.com/story/ousted-bangladeshi-leader-sheikh-hasina-will-be-executed-if-she-returns-home-prosecutor-says-13627998",
       "image": "https://e3.365dm.com/26/12/768x432/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206"
@@ -1189,11 +1189,11 @@
       "source": "BBC News",
       "time": "13:20",
       "title": "Why I have travelled to India for endometriosis treatment",
-      "titleVi": "Vì sao tôi sang Ấn Độ để điều trị lạc nội mạc tử cung",
+      "titleVi": "Lý do tôi đến Ấn Độ điều trị lạc nội mạc tử cung",
       "topic": "Sức khỏe",
       "summary": [
-        "Yoganshi Bhatt đang tìm kiếm phương pháp điều trị lạc nội mạc tử cung tại Ấn Độ.",
-        "Cô điều trị tư nhân tại một bệnh viện chuyên về sức khỏe phụ nữ."
+        "Yoganshi Bhatt tìm kiếm phương pháp điều trị tư nhân.",
+        "Bệnh viện chuyên khoa tập trung vào sức khỏe phụ nữ."
       ],
       "url": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/cac7/live/fab1df70-fae2-11f1-9a3b-5d1eca5dc5f4.jpg"
@@ -1204,11 +1204,11 @@
       "source": "NY Times",
       "time": "12:48",
       "title": "A Quest to Undo Extinction",
-      "titleVi": "Hành trình đảo ngược sự tuyệt chủng",
+      "titleVi": "Nỗ lực hồi sinh những loài đã tuyệt chủng",
       "topic": "Khoa học - Công nghệ",
       "summary": [
-        "New York Times điều tra tuyên bố hồi sinh loài sói khổng lồ tiền sử của Colossal Biosciences.",
-        "Colossal Biosciences là một công ty trị giá 10 tỷ USD tại Mỹ."
+        "Colossal Biosciences tuyên bố hồi sinh sói tuyết thời tiền sử.",
+        "Công ty Mỹ này hiện được định giá 10 tỷ USD."
       ],
       "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
       "image": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-articleLarge.jpg"
@@ -1219,11 +1219,11 @@
       "source": "Al Jazeera",
       "time": "12:19",
       "title": "Red rebellion: Fans protest as United climb off bottom of table",
-      "titleVi": "Cuộc nổi dậy đỏ: Người hâm mộ phản đối khi United thoát khỏi đáy bảng",
+      "titleVi": "Cổ động viên Manchester United biểu tình dù đội bóng thoát đáy bảng",
       "topic": "Thể thao",
       "summary": [
-        "Người hâm mộ Manchester United biểu tình khi đội bóng thoát khỏi vị trí cuối bảng.",
-        "Họ đã có hơn 20 năm phản đối gia đình Glazer, chủ sở hữu câu lạc bộ."
+        "Người hâm mộ phản đối gia đình Glazer hơn 20 năm qua.",
+        "Manchester United vừa thoát khỏi vị trí cuối bảng xếp hạng."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798435108.jpg?resize=770%2C513&quality=80"
@@ -1237,8 +1237,8 @@
       "titleVi": "Nga trả tự do cho ngôi sao bóng đá bãi biển để trở về Brazil",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Nga đã trả tự do cho một ngôi sao bóng đá bãi biển để người này trở về Brazil.",
-        "Đổi lại, Moscow nhận về một điệp viên Nga từng hoạt động ngầm tại Brazil."
+        "Nga đổi ngôi sao bóng đá lấy một đặc vụ tình báo.",
+        "Thỏa thuận này được xác nhận bởi quan chức Brazil."
       ],
       "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
       "image": "https://static01.nyt.com/images/2026/01/27/multimedia/27int-brazil-russia-prisoner-zkjp/27int-brazil-russia-prisoner-zkjp-articleLarge.jpg"
@@ -1249,11 +1249,11 @@
       "source": "NY Times",
       "time": "12:01",
       "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-      "titleVi": "Nước Pháp nhiều năm thức dậy cùng Nicolas Demorand, cho đến khi ông tiết lộ bí mật",
-      "topic": "Sức khỏe",
+      "titleVi": "Bí mật đằng sau vẻ ngoài của phát thanh viên Nicolas Demorand",
+      "topic": "Đời sống",
       "summary": [
-        "Người dẫn chương trình phát thanh nổi tiếng nước Pháp Nicolas Demorand tiết lộ mình mắc chứng rối loạn lưỡng cực.",
-        "Ông đã trở thành người ủng hộ tích cực cho các vấn đề sức khỏe tâm thần."
+        "Nicolas Demorand là phát thanh viên nổi tiếng tại Pháp.",
+        "Ông công khai mắc rối loạn lưỡng cực để truyền cảm hứng."
       ],
       "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-france-anchor-profile-01-tvlz/28int-france-anchor-profile-01-tvlz-articleLarge.jpg"
@@ -1264,11 +1264,11 @@
       "source": "Al Jazeera",
       "time": "10:55",
       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "titleVi": "Ông Trump nói Cục Dự trữ Liên bang Mỹ là kẻ thù 'nguy hiểm' hơn Trung Quốc hay Nga",
+      "titleVi": "Ông Trump gọi Cục Dự trữ Liên bang Mỹ là kẻ thù nguy hiểm hơn Trung Quốc hay Nga",
       "topic": "Kinh tế",
       "summary": [
-        "Tổng thống Mỹ tiếp tục chỉ trích Cục Dự trữ Liên bang (Fed), coi đây là kẻ thù nguy hiểm hơn Trung Quốc hay Nga.",
-        "Ông Trump yêu cầu ngân hàng trung ương phải hạ lãi suất."
+        "Tổng thống Mỹ liên tục chỉ trích ngân hàng trung ương.",
+        "Ông yêu cầu Cục Dự trữ Liên bang cắt giảm lãi suất."
       ],
       "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26096607026275-1798418324_f37681-1798420574.jpg?resize=770%2C513&quality=80"
@@ -1279,11 +1279,11 @@
       "source": "Al Jazeera",
       "time": "10:41",
       "title": "Japan executes two death-row inmates",
-      "titleVi": "Nhật Bản thi hành án tử hình đối với hai tử tù",
+      "titleVi": "Nhật Bản thi hành án tử hình hai tử tù",
       "topic": "Pháp luật",
       "summary": [
-        "Nhật Bản đã tiến hành tử hình hai phạm nhân.",
-        "Một trong số đó là Satoshi Uematsu, kẻ đã sát hại 19 người trong vụ tấn công bằng dao tại viện dưỡng lão năm 2016."
+        "Satoshi Uematsu là một trong hai người bị thi hành án.",
+        "Tử tù này từng giết 19 người trong vụ đâm dao năm 2016."
       ],
       "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=770%2C513"
@@ -1294,11 +1294,11 @@
       "source": "BBC News",
       "time": "10:37",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "titleVi": "Singapore trở thành quốc gia đầu tiên truy tố Megaspeed trong vụ bê bối chip Nvidia",
+      "titleVi": "Singapore là quốc gia đầu tiên khởi tố Megaspeed trong bê bối chip Nvidia",
       "topic": "Pháp luật",
       "summary": [
-        "Singapore là nước đầu tiên truy tố công ty Megaspeed liên quan đến vụ bê bối chip Nvidia.",
-        "Công ty này bị điều tra về cáo buộc buôn lậu chip và mối quan hệ của một cựu giám đốc điều hành với ông Jensen Huang."
+        "Công ty bị điều tra về cáo buộc buôn lậu chip.",
+        "Cựu giám đốc điều hành vướng bê bối cá nhân với Jensen Huang."
       ],
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
@@ -1309,11 +1309,11 @@
       "source": "Al Jazeera",
       "time": "10:36",
       "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-      "titleVi": "Singapore buộc tội Megaspeed chuyển trái phép chip Nvidia",
+      "titleVi": "Singapore khởi tố Megaspeed vì vận chuyển trái phép chip Nvidia",
       "topic": "Pháp luật",
       "summary": [
-        "Singapore là khu vực tài phán đầu tiên truy tố công ty trong vụ bê bối buôn lậu chip Nvidia.",
-        "Megaspeed bị buộc tội chuyển giao trái phép các chip này."
+        "Singapore là khu vực đầu tiên khởi tố Megaspeed.",
+        "Công ty này là trung tâm của bê bối buôn lậu chip Nvidia."
       ],
       "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3CD7ZQ__v1__MidRes__FilesSingaporeUsNvidiaProbeEspionage-1798427770_d7a9e5-1798427875.jpg?resize=770%2C513&quality=80"
@@ -1324,11 +1324,11 @@
       "source": "BBC News",
       "time": "10:10",
       "title": "Serbia's student-led movement declares victory in presidential election",
-      "titleVi": "Phong trào do sinh viên dẫn dắt ở Serbia tuyên bố chiến thắng trong bầu cử tổng thống",
+      "titleVi": "Phong trào do sinh viên dẫn đầu tại Serbia tuyên bố chiến thắng bầu cử tổng thống",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Ứng cử viên Radomir Saičić của Danh sách Sinh viên giành được 83,7% số phiếu.",
-        "Dữ liệu sơ bộ từ tổ chức thăm dò CRTA xác nhận kết quả chiến thắng."
+        "Ứng viên Radomir Saičić giành chiến thắng.",
+        "Tỉ lệ ủng hộ đạt 83,7% theo số liệu sơ bộ."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
@@ -1339,11 +1339,11 @@
       "source": "Sky News",
       "time": "10:07",
       "title": "'A war is not the answer': Trump urged not to invade Cuba as opposition grows",
-      "titleVi": "Tổng thống Trump được thúc giục không xâm lược Cuba khi sự phản đối gia tăng",
+      "titleVi": "Ông Trump được khuyên không tấn công Cuba trong bối cảnh sự phản đối gia tăng",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Tổng thống Donald Trump được cảnh báo rằng một cuộc chiến tranh xâm lược không phải là câu trả lời.",
-        "Quan ngại gia tăng về khả năng ông có thể phát động hành động quân sự ở Cuba."
+        "Tổng thống Donald Trump đối mặt với làn sóng phản đối hành động quân sự.",
+        "Nhiều cảnh báo cho rằng chiến tranh không phải là giải pháp."
       ],
       "url": "https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988",
       "image": "https://e3.365dm.com/26/12/768x432/skynews-cuba-mexico_7442806.jpg?20261228034544"
@@ -1354,11 +1354,11 @@
       "source": "Al Jazeera",
       "time": "09:16",
       "title": "Three explosions in Beirut’s southern suburbs",
-      "titleVi": "Ba vụ nổ ở vùng ngoại ô phía nam Beirut",
+      "titleVi": "Ba vụ nổ tại vùng ngoại ô phía nam Beirut",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Ba vụ nổ đã được báo cáo tại vùng ngoại ô phía nam của Beirut.",
-        "Khu vực này là một thành trì của phong trào Hezbollah."
+        "Ba vụ nổ xảy ra tại ngoại ô Beirut.",
+        "Khu vực này được coi là thành trì của Hezbollah."
       ],
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798424150.jpg?resize=770%2C513&quality=80"
@@ -1369,11 +1369,11 @@
       "source": "Al Jazeera",
       "time": "09:04",
       "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "titleVi": "Nền kinh tế Trung Quốc bước vào năm 2027 gánh nặng bởi người tiêu dùng không chịu chi tiêu",
+      "titleVi": "Nền kinh tế Trung Quốc bước vào năm 2027 với gánh nặng từ người tiêu dùng thắt chặt chi tiêu",
       "topic": "Kinh tế",
       "summary": [
-        "Nền kinh tế lớn thứ hai thế giới ngày càng phụ thuộc vào xuất khẩu.",
-        "Tình trạng này khiến Trung Quốc dễ bị tổn thương trước chủ nghĩa bảo hộ gia tăng."
+        "Kinh tế Trung Quốc ngày càng phụ thuộc vào xuất khẩu.",
+        "Sự sụt giảm chi tiêu nội địa khiến nước này dễ tổn thương trước chủ nghĩa bảo hộ."
       ],
       "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP24199584131644-1797901802.jpg?resize=770%2C513"
@@ -1384,11 +1384,11 @@
       "source": "Al Jazeera",
       "time": "09:00",
       "title": "LIVE: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
-      "titleVi": "TRỰC TIẾP: Sheikh Hasina nói 'không được phép' vào Bangladesh",
+      "titleVi": "TRỰC TIẾP: Bà Sheikh Hasina cho biết không được phép nhập cảnh Bangladesh",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Cựu Thủ tướng đối mặt với án tử hình nếu trở lại.",
-        "Giới chức trước đó cho biết bà sẽ bị bắt giữ ngay lập tức nếu về nước."
+        "Cựu Thủ tướng đối mặt với án tử hình.",
+        "Nhà chức trách khẳng định sẽ bắt giữ bà nếu quay lại nước này."
       ],
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T055336Z_1849830387_RC2TGPAKIS0D_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798437750.jpg?resize=770%2C513"
@@ -1399,11 +1399,11 @@
       "source": "NY Times",
       "time": "08:58",
       "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-      "titleVi": "Biểu tình do Netanyahu dẫn dắt đặt ra thử thách sớm cho chính phủ mới của Israel",
+      "titleVi": "Sự bất ổn dưới thời Netanyahu đặt ra bài kiểm tra đầu tiên cho chính phủ mới của Israel",
       "topic": "Chính trị - Quân sự",
       "summary": [
-        "Gadi Eisenkot trở thành nhà lãnh đạo mới của Israel cách đây hai tuần với cam kết mang lại sự ổn định.",
-        "Đối thủ của ông hiện ở phe đối lập tuyên bố sẽ chiến đấu ở mọi ngã rẽ."
+        "Gadi Eisenkot vừa trở thành lãnh đạo Israel cách đây 2 tuần.",
+        "Phe đối lập cam kết sẽ phản đối chính phủ mới ở mọi khía cạnh."
       ],
       "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
       "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-articleLarge.jpg"
@@ -1414,11 +1414,11 @@
       "source": "Al Jazeera",
       "time": "08:52",
       "title": "Three blasts rock Lebanon’s Beirut suburbs",
-      "titleVi": "Ba vụ nổ làm rung chuyển ngoại ô Beirut của Li-băng",
-      "topic": "Xã hội",
+      "titleVi": "Ba vụ nổ rung chuyển vùng ngoại ô Beirut, Lebanon",
+      "topic": "Chính trị - Quân sự",
       "summary": [
-        "Nghị sĩ Li-băng cho biết các vụ nổ do tai nạn tại một nhà máy giày.",
-        "Không có trường hợp tử vong hay thương vong nào được ghi nhận."
+        "Nhà lập pháp Lebanon xác nhận vụ nổ do tai nạn tại một xưởng giày.",
+        "Sự cố không gây thương vong về người."
       ],
       "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31b4899cf4-1798419593.jpg?resize=770%2C513"
@@ -1429,11 +1429,11 @@
       "source": "Al Jazeera",
       "time": "08:29",
       "title": "Third Christmas stampede in Nigeria kills 12",
-      "titleVi": "Vụ giẫm đạp dịp Giáng sinh thứ ba ở Nigeria khiến 12 người thiệt mạng",
+      "titleVi": "Vụ giẫm đạp dịp Giáng sinh lần thứ ba tại Nigeria khiến 12 người thiệt mạng",
       "topic": "Xã hội",
       "summary": [
-        "Hàng chục người đã bị giẫm đạp đến chết.",
-        "Sự việc xảy ra trong ba vụ giẫm đạp tại Nigeria trong kỳ nghỉ Giáng sinh."
+        "Ba vụ giẫm đạp đã xảy ra trong kỳ nghỉ Giáng sinh tại Nigeria.",
+        "Nhiều nạn nhân đã thiệt mạng trong các sự cố này."
       ],
       "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360545769407-1798417875.jpg?resize=770%2C513"
@@ -1445,10 +1445,10 @@
       "time": "08:13",
       "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
       "titleVi": "Bắt giữ ban tổ chức sau khi 21 người chết trong vụ giẫm đạp tại buổi hòa nhạc của Tiakola ở Cameroon",
-      "topic": "Pháp luật",
+      "topic": "Xã hội",
       "summary": [
-        "Số lượng khán giả đến sân vận động quân sự Ngoa-Ekelle vượt quá sức chứa của địa điểm.",
-        "Bộ trưởng chính phủ đã xác nhận nguyên nhân và việc giam giữ những người liên quan."
+        "Số người tham gia vượt quá sức chứa của sân vận động Ngoa-Ekelle.",
+        "Giới chức đã tiến hành bắt giữ các nhà tổ chức sự kiện."
       ],
       "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
@@ -1461,12 +1461,12 @@
       "source": "CNBC",
       "time": "11:04",
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "titleVi": "Singapore truy tố cựu khách hàng của Nvidia là Megaspeed vì cáo buộc liên quan đến 162 triệu USD tiền phạm tội",
+      "titleVi": "Singapore buộc tội Megaspeed trong vụ rửa tiền hơn 162 triệu USD từ Nvidia",
       "topic": "Doanh nghiệp",
       "score": 8,
       "summary": [
-        "Megaspeed bị cáo buộc âm mưu chuyển giao 576 máy chủ dùng chip Nvidia trị giá 161,84 triệu USD.",
-        "Các công tố viên cáo buộc số máy chủ này là tài sản có được từ hoạt động phạm tội."
+        "Megaspeed bị cáo buộc âm mưu vận chuyển 576 máy chủ Nvidia.",
+        "Số tài sản này trị giá 161,84 triệu USD, được cho là tiền phạm tội."
       ],
       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=720&h=405"
@@ -1477,12 +1477,12 @@
       "source": "CNBC",
       "time": "05:58",
       "title": "Trump says he will let export-control bill become law without his signature",
-      "titleVi": "Ông Trump tuyên bố sẽ để dự luật kiểm soát xuất khẩu thành luật mà không cần chữ ký",
+      "titleVi": "Trump sẽ để dự luật kiểm soát xuất khẩu thành luật mà không cần ký tên",
       "topic": "Doanh nghiệp",
       "score": 8,
       "summary": [
-        "Dự luật kiểm soát xuất khẩu chip sẽ tự động thành luật nếu ông Trump không ký cũng không phủ quyết.",
-        "Thời hạn để quyết định là trong vòng 10 ngày kể từ khi nhận được dự luật."
+        "Trump không ký cũng không phủ quyết dự luật trong vòng 10 ngày.",
+        "Dự luật chip sẽ tự động trở thành luật theo quy định."
       ],
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108577110-1798076601136-gettyimages-2302155357-cs012566_mjqqgpzh.jpeg?v=1798115483&w=720&h=405"
@@ -1493,12 +1493,12 @@
       "source": "TechCrunch",
       "time": "02:32",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "titleVi": "Google cho biết đang bổ sung rào cản để ngăn Gemini làm suy yếu hệ thống mật mã",
-      "topic": "Bảo mật",
+      "titleVi": "Google bổ sung các rào cản để ngăn Gemini làm suy yếu mật mã",
+      "topic": "AI",
       "score": 8,
       "summary": [
-        "Google đang thêm các biện pháp bảo vệ để ngăn mô hình AI Gemini làm suy yếu tính năng mật mã.",
-        "Các công ty công nghệ thường gặp khó khăn khi quyết định hạn chế năng lực AI vì lý do an toàn."
+        "Google giới hạn khả năng của mô hình AI Gemini.",
+        "Mục tiêu là đảm bảo tính an toàn cho hệ thống mật mã."
       ],
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?w=720"
@@ -1509,12 +1509,12 @@
       "source": "NY Times",
       "time": "23:40",
       "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-      "titleVi": "Mối đe dọa lớn nhất từ A.I. có thể nhắm vào cơ sở hạ tầng đời sống hằng ngày",
+      "titleVi": "Mối đe dọa lớn nhất từ AI có thể nằm ở cơ sở hạ tầng đời sống",
       "topic": "Bảo mật",
       "score": 8,
       "summary": [
-        "Các tin tặc sử dụng A.I. hiện nay dễ dàng tấn công hơn bao giờ hết.",
-        "Mục tiêu bị đe dọa là các cơ sở hạ tầng thiết yếu phục vụ đời sống hằng ngày."
+        "Hacker sử dụng AI để tấn công cơ sở hạ tầng quan trọng.",
+        "Việc tấn công các hệ thống đời thường trở nên dễ dàng hơn."
       ],
       "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
       "image": null
@@ -1525,15 +1525,31 @@
       "source": "The Verge",
       "time": "19:00",
       "title": "How China’s EVs became an existential threat to the US",
-      "titleVi": "Xe điện Trung Quốc đã trở thành mối đe dọa sống còn đối với Mỹ như thế nào",
+      "titleVi": "Xe điện Trung Quốc trở thành mối đe dọa hiện hữu với Mỹ như thế nào",
       "topic": "Doanh nghiệp",
       "score": 8,
       "summary": [
-        "Tàu chở hàng của BYD đang chất xe để xuất khẩu ra thị trường nước ngoài tại cảng Thái Thương, Trung Quốc.",
-        "Sự chuyển đổi nhanh chóng của ngành công nghiệp ô tô toàn cầu đang tạo ra thách thức lớn cho Mỹ."
+        "Ngành công nghiệp ô tô toàn cầu đang có sự biến đổi mạnh mẽ.",
+        "Các hãng xe Trung Quốc mở rộng xuất khẩu sang nhiều thị trường."
       ],
       "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=720"
+    },
+    {
+      "id": "tech-d9e1b96df4f7",
+      "region": "tech",
+      "source": "Wired",
+      "time": "18:30",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "titleVi": "Giấc mơ nhiệt hạch lạnh đang cố gắng hồi sinh",
+      "topic": "Khoa học",
+      "score": 8,
+      "summary": [
+        "Các nhà vật lý đang khôi phục nghiên cứu về nhiệt hạch lạnh.",
+        "Mục tiêu là tìm kiếm các quy luật cơ bản mới của tự nhiên."
+      ],
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/w_720,c_limit/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg"
     },
     {
       "id": "tech-8695fe737934",
@@ -1541,12 +1557,12 @@
       "source": "CNBC",
       "time": "10:51",
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "titleVi": "Từ cú hích Kospi đến K-pop AI: Công nghệ đã định hình lại Hàn Quốc năm 2026 như thế nào",
+      "titleVi": "Từ bùng nổ Kospi đến AI K-pop: Công nghệ đã định hình lại Hàn Quốc năm 2026",
       "topic": "AI",
       "score": 7,
       "summary": [
-        "Bùng nổ AI tại Hàn Quốc làm thay đổi mức lương nhân sự ngành chip và thu hút sinh viên học ngành bán dẫn.",
-        "Công nghệ AI cũng được đưa vào các dịch vụ công và văn hóa đại chúng."
+        "Làn sóng AI thúc đẩy thu nhập nhân viên và giáo dục bán dẫn.",
+        "AI được tích hợp vào dịch vụ công và văn hóa đại chúng."
       ],
       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=720&h=405"
@@ -1557,12 +1573,12 @@
       "source": "BBC News",
       "time": "07:20",
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "titleVi": "Tòa án Ấn Độ tồn đọng hơn 50 triệu vụ án - AI có thể giúp ích không?",
+      "titleVi": "Tòa án Ấn Độ tồn đọng hơn 50 triệu vụ án - AI có thể giúp gì?",
       "topic": "AI",
       "score": 7,
       "summary": [
-        "Các tòa án tại Ấn Độ đang tồn đọng hơn 50 triệu vụ án chưa được giải quyết.",
-        "Các công cụ như Adalat AI và Nyaay AI được kỳ vọng giúp giảm tải và đẩy nhanh quá trình xét xử."
+        "Hơn 50 triệu vụ án đang chờ xử lý tại tòa án Ấn Độ.",
+        "Các công cụ AI như Adalat AI được kỳ vọng đẩy nhanh công lý."
       ],
       "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/640/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg"
@@ -1573,31 +1589,15 @@
       "source": "TechCrunch",
       "time": "00:00",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "titleVi": "Châu Á - Thái Bình Dương khép lại năm 2026 trong tình trạng cảnh báo an ninh mạng cao độ",
+      "titleVi": "Châu Á - Thái Bình Dương khép lại năm 2026 trong báo động an ninh mạng cao",
       "topic": "Bảo mật",
       "score": 7,
       "summary": [
-        "Một vụ tấn công nghi có sự hỗ trợ của AI đã nhắm vào lĩnh vực thanh toán của Trung Quốc.",
-        "Hàng loạt vụ rò rỉ dữ liệu khiến thông tin cá nhân của hàng triệu người trong khu vực gặp rủi ro."
+        "Tấn công hỗ trợ bởi AI nhắm vào ngành thanh toán Trung Quốc.",
+        "Hàng loạt vụ rò rỉ dữ liệu đe dọa thông tin cá nhân của hàng triệu người."
       ],
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?w=720"
-    },
-    {
-      "id": "tech-d9e1b96df4f7",
-      "region": "tech",
-      "source": "Wired",
-      "time": "18:30",
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "titleVi": "Giấc mơ nhiệt hạch lạnh đang nỗ lực hồi sinh từ cõi chết",
-      "topic": "Khoa học",
-      "score": 7,
-      "summary": [
-        "Bê bối khoa học từng dập tắt hy vọng ngắn ngủi về phản ứng nhiệt hạch lạnh.",
-        "Một số nhà vật lý đang khôi phục ý tưởng này khi tìm kiếm các định luật cơ bản mới của tự nhiên."
-      ],
-      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/w_720,c_limit/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg"
     },
     {
       "id": "tech-aa71f5ce938d",
@@ -1606,14 +1606,30 @@
       "time": "18:00",
       "title": "Vibe Printing Is the Future of Manufacturing",
       "titleVi": "Vibe Printing là tương lai của ngành sản xuất",
-      "topic": "Thiết bị",
+      "topic": "Phần mềm - Internet",
       "score": 7,
       "summary": [
-        "Phong trào mới sử dụng chatbot AI và máy in 3D để tự sản xuất đồ chơi, đạo cụ và đồ gia dụng tại nhà.",
-        "Xu hướng này đang làm thay đổi cách thức sản xuất truyền thống."
+        "Sử dụng AI chatbot và máy in 3D để tự sản xuất tại nhà.",
+        "Xu hướng này thay đổi cách làm ra đồ chơi và đồ gia dụng."
       ],
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/w_720,c_limit/Home%20Factory%20final.jpg"
+    },
+    {
+      "id": "tech-6ed6be43d7bd",
+      "region": "tech",
+      "source": "9to5Mac",
+      "time": "09:39",
+      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+      "titleVi": "Liệu dòng máy tính để bàn Mac có chỗ cho một mẫu rẻ hơn?",
+      "topic": "Thiết bị",
+      "score": 6,
+      "summary": [
+        "Mac mini M4 ra mắt năm 2024 với mức giá khởi điểm 599 USD.",
+        "Máy được trang bị 16GB RAM và 256GB dung lượng lưu trữ."
+      ],
+      "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&strip=all&w=720"
     },
     {
       "id": "tech-740459231b16",
@@ -1621,15 +1637,47 @@
       "source": "TechCrunch",
       "time": "00:18",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "titleVi": "Vodafone cho biết vụ tấn công mạng ảnh hưởng đến 'thông tin hạn chế của một số khách hàng'",
+      "titleVi": "Vodafone cho biết cuộc tấn công mạng ảnh hưởng đến thông tin của một số khách hàng",
       "topic": "Bảo mật",
       "score": 6,
       "summary": [
-        "Nhà mạng Vodafone thông báo vụ tấn công mạng ngày 22/12 đã làm rò rỉ thông tin hạn chế của một số khách hàng.",
-        "Thông tin bị ảnh hưởng được xác nhận là ở mức độ hạn chế."
+        "Nhà mạng Vodafone xác nhận bị tấn công mạng vào ngày 22 tháng 12.",
+        "Sự cố làm lộ thông tin hạn chế của một số khách hàng."
       ],
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
       "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?w=720"
+    },
+    {
+      "id": "tech-4a7cab9a2cbc",
+      "region": "tech",
+      "source": "TechCrunch",
+      "time": "23:00",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "titleVi": "21 startup hàng đầu về tiêu dùng, edtech và tác động xã hội từ Disrupt Startup Battlefield",
+      "topic": "Doanh nghiệp",
+      "score": 6,
+      "summary": [
+        "Cuộc thi Startup Battlefield thu hút hàng nghìn đơn đăng ký mỗi năm.",
+        "Công bố danh sách các startup được chọn lọc từ nhóm Startup Battlefield 200."
+      ],
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?w=720"
+    },
+    {
+      "id": "tech-acc866fd1788",
+      "region": "tech",
+      "source": "TechCrunch",
+      "time": "22:00",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "titleVi": "38 startup hàng đầu về công nghệ sinh học, dược phẩm, sức khỏe từ Disrupt Startup Battlefield",
+      "topic": "Doanh nghiệp",
+      "score": 6,
+      "summary": [
+        "Danh sách 38 startup tiêu biểu trong lĩnh vực công nghệ sinh học và sức khỏe.",
+        "Đây là các đơn vị được lựa chọn từ chương trình Startup Battlefield 200."
+      ],
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?w=720"
     },
     {
       "id": "tech-a099ac1c82b7",
@@ -1637,12 +1685,12 @@
       "source": "Wired",
       "time": "17:30",
       "title": "It’s Official. I’m a Widget Guy Now",
-      "titleVi": "Chính thức: Tôi đã trở thành tín đồ của Widget",
+      "titleVi": "Chính thức rồi. Bây giờ tôi là người cuồng widget",
       "topic": "AI",
       "score": 6,
       "summary": [
-        "Tác giả đã sử dụng Claude của Anthropic để tạo nhiều widget cá nhân hóa.",
-        "Điện thoại thông minh giờ đây mang lại cảm giác như không gian riêng thay vì chỉ là tập hợp các ứng dụng."
+        "Sử dụng Claude của Anthropic để tạo các widget cá nhân hóa.",
+        "Trải nghiệm smartphone thay đổi nhờ tích hợp AI tạo nội dung."
       ],
       "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
       "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/w_720,c_limit/GettyImages-2306943809.jpg"
