@@ -84,8 +84,8 @@
     }
 
     function shiftDate(deltaDays) {
-      const d = new Date(currentDate + "T00:00:00");
-      d.setDate(d.getDate() + deltaDays);
+      const d = new Date(currentDate + "T00:00:00Z");
+      d.setUTCDate(d.getUTCDate() + deltaDays);
       const next = d.toISOString().slice(0, 10);
       document.getElementById("date-picker").value = next;
       loadByDate(next);
