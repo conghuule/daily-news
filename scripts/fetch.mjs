@@ -193,4 +193,10 @@ async function main() {
   console.log("Hoàn tất!");
 }
 
-main();
+// Thoát chủ động: kết nối RSS bị lỗi (vd. 403) có thể giữ tiến trình chạy mãi
+main()
+  .then(() => process.exit(0))
+  .catch(err => {
+    console.error(err);
+    process.exit(1);
+  });
