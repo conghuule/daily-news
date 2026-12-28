@@ -179,14 +179,23 @@ async function callModel(model, prompt, schema, isValid, count) {
   return parsed;
 }
 
+// Khi mọi model đều lỗi: chờ rồi thử lại các model nhẹ, vốn ít quá tải nhất
+const RETRY_MODELS = GEMINI_MODELS.slice(-2);
+const RETRY_DELAYS_MS = [15000, 30000];
+
 // Model hết quota, quá tải hoặc quá hạn sẽ bị bỏ qua trong phần còn lại của lượt chạy
 const skippedModels = new Set();
 
 // Thử lần lượt từ model cao nhất, lỗi thì chuyển xuống model thấp hơn
 async function callGemini(label, prompt, schema, isValid, count) {
   const last = GEMINI_MODELS.at(-1);
-  for (const model of GEMINI_MODELS) {
-    if (skippedModels.has(model.id)) continue;
+  const attempts = [
+    ...GEMINI_MODELS.map(model => ({ model, delayMs: 0 })),
+    ...RETRY_DELAYS_MS.flatMap(delayMs => RETRY_MODELS.map((model, i) => ({ model, delayMs: i ? 0 : delayMs, isRetry: true })))
+  ];
+  for (const { model, delayMs, isRetry } of attempts) {
+    if (!isRetry && skippedModels.has(model.id)) continue;
+    if (delayMs) await new Promise(r => setTimeout(r, delayMs));
     try {
       const parsed = await callModel(model, prompt, schema, isValid, count);
       console.log(`${label} ${count} bài bằng ${model.id}`);
