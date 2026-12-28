@@ -1,0 +1,12 @@
+# Điểm Tin 50/50 (Tự động hóa bằng GitHub Actions)
+
+## Hướng dẫn deploy nhanh:
+1. Tạo repository mới trên GitHub và đẩy toàn bộ các file trong thư mục này lên nhánh `main`.
+2. Vào **Settings → Secrets and variables → Actions → New repository secret**:
+   - Name: `GEMINI_API_KEY`
+   - Value: API key Gemini của bạn (tùy chọn; nếu không có vẫn chạy fallback bằng mô tả gốc của RSS).
+3. Vào tab **Actions → Daily News Fetch → Run workflow** để chạy lấy báo lần đầu tiên ngay lập tức (những ngày sau sẽ tự chạy lúc 06:00 sáng giờ VN).
+4. Vào **Settings → Pages → Build and deployment**:
+   - Source: `Deploy from a branch`
+   - Branch: `main` / `(root)`
+   - Nhấn **Save** và mở link GitHub Pages trên iPhone.

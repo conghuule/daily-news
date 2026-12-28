@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Điểm Tin 50/50</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { -webkit-tap-highlight-color: transparent; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen pb-16">
+
+  <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200 px-4 pt-3 pb-3">
+    <div class="max-w-2xl mx-auto space-y-2.5">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h1 class="text-lg font-bold tracking-tight text-slate-900">Điểm Tin Sáng</h1>
+          <p id="status-text" class="text-[11px] text-slate-500">50 VN • 50 Thế giới</p>
+        </div>
+
+        <!-- Chọn ngày trong tháng -->
+        <div class="flex items-center gap-1.5">
+          <button onclick="shiftDate(-1)" class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 font-bold active:scale-95">‹</button>
+          <input id="date-picker" type="date" onchange="loadByDate(this.value)"
+            class="text-xs font-semibold bg-slate-100 border border-slate-200 rounded-lg px-2 py-1.5 text-slate-800" />
+          <button onclick="shiftDate(1)" class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 font-bold active:scale-95">›</button>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="grid grid-cols-2 gap-2 bg-slate-100 p-1 rounded-xl">
+        <button id="tab-vn" onclick="switchTab('vn')" class="py-1.5 text-sm font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm">
+          Việt Nam (<span id="count-vn">0</span>)
+        </button>
+        <button id="tab-world" onclick="switchTab('world')" class="py-1.5 text-sm font-semibold rounded-lg transition text-slate-500">
+          Thế giới (<span id="count-world">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-2xl mx-auto px-4 mt-4 space-y-3" id="news-container"></main>
+
+  <script>
+    let currentTab = "vn";
+    let currentDate = "";
+    let currentData = { vn: [], world: [] };
+
+    function getStorageKey(dateStr) {
+      return `news_read_${dateStr}`;
+    }
+
+    function getReadIds(dateStr) {
+      try {
+        return JSON.parse(localStorage.getItem(getStorageKey(dateStr)) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function toggleRead(id) {
+      let readIds = getReadIds(currentDate);
+      if (readIds.includes(id)) {
+        readIds = readIds.filter(x => x !== id);
+      } else {
+        readIds.push(id);
+      }
+      localStorage.setItem(getStorageKey(currentDate), JSON.stringify(readIds));
+      render();
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.getElementById("tab-vn").className =
+        tab === "vn"
+          ? "py-1.5 text-sm font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm"
+          : "py-1.5 text-sm font-semibold rounded-lg transition text-slate-500";
+      document.getElementById("tab-world").className =
+        tab === "world"
+          ? "py-1.5 text-sm font-semibold rounded-lg transition bg-white text-slate-900 shadow-sm"
+          : "py-1.5 text-sm font-semibold rounded-lg transition text-slate-500";
+      render();
+    }
+
+    function shiftDate(deltaDays) {
+      const d = new Date(currentDate + "T00:00:00");
+      d.setDate(d.getDate() + deltaDays);
+      const next = d.toISOString().slice(0, 10);
+      document.getElementById("date-picker").value = next;
+      loadByDate(next);
+    }
+
+    async function loadByDate(dateStr) {
+      currentDate = dateStr;
+      const container = document.getElementById("news-container");
+      container.innerHTML = `<p class="text-center text-sm text-slate-400 py-10">Đang tải dữ liệu ngày ${dateStr}...</p>`;
+
+      try {
+        const res = await fetch(`./data/${dateStr}.json`);
+        if (!res.ok) throw new Error("Không có dữ liệu");
+        currentData = await res.json();
+        document.getElementById("status-text").innerText =
+          `${currentData.vn.length} VN • ${currentData.world.length} Thế giới`;
+        render();
+      } catch {
+        currentData = { vn: [], world: [] };
+        document.getElementById("count-vn").innerText = "0";
+        document.getElementById("count-world").innerText = "0";
+        document.getElementById("status-text").innerText = "Chưa có dữ liệu";
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-6 text-center border border-slate-200">
+            <p class="text-sm font-medium text-slate-700">Không có bản tin cho ngày ${dateStr}</p>
+            <p class="text-xs text-slate-400 mt-1">Hãy chọn ngày khác đã có dữ liệu trên lịch.</p>
+          </div>`;
+      }
+    }
+
+    function render() {
+      const readIds = getReadIds(currentDate);
+      const vnList = currentData.vn || [];
+      const worldList = currentData.world || [];
+
+      const vnUnread = vnList.filter(n => !readIds.includes(n.id)).length;
+      const worldUnread = worldList.filter(n => !readIds.includes(n.id)).length;
+      document.getElementById("count-vn").innerText = `${vnUnread}/${vnList.length}`;
+      document.getElementById("count-world").innerText = `${worldUnread}/${worldList.length}`;
+
+      const items = (currentTab === "vn" ? vnList : worldList)
+        .slice()
+        .sort((a, b) => (readIds.includes(a.id) ? 1 : 0) - (readIds.includes(b.id) ? 1 : 0));
+
+      const container = document.getElementById("news-container");
+      container.innerHTML = items.map(item => {
+        const isRead = readIds.includes(item.id);
+        return `
+          <article class="rounded-2xl p-4 border transition-all ${
+            isRead ? "bg-slate-50 border-slate-200 opacity-60" : "bg-white border-slate-200 shadow-sm"
+          }">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <div class="flex items-center gap-2 text-xs">
+                <span class="font-semibold px-2 py-0.5 rounded-md ${
+                  isRead ? "bg-slate-200 text-slate-600" : "bg-blue-50 text-blue-700"
+                }">${item.source}</span>
+                <span class="text-slate-400">${item.time || ""}</span>
+              </div>
+              <span class="text-[11px] font-medium px-2 py-0.5 rounded-full ${
+                isRead ? "bg-slate-200 text-slate-600" : "bg-emerald-50 text-emerald-700"
+              }">${isRead ? "Đã đọc" : "Chưa đọc"}</span>
+            </div>
+
+            <h2 class="text-sm font-bold leading-snug mb-2 ${isRead ? "line-through text-slate-500" : "text-slate-900"}">
+              ${item.title}
+            </h2>
+
+            <ul class="space-y-1 mb-3 text-xs text-slate-600 list-disc pl-4">
+              ${(item.summary || []).map(p => `<li>${p}</li>`).join("")}
+            </ul>
+
+            <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer"
+                class="text-xs font-semibold text-blue-600 hover:underline">
+                Đọc bài gốc →
+              </a>
+              <button onclick="toggleRead('${item.id}')"
+                class="text-xs font-semibold px-3 py-1.5 rounded-lg active:scale-95 ${
+                  isRead ? "bg-slate-200 text-slate-700" : "bg-slate-900 text-white"
+                }">
+                ${isRead ? "Bỏ đánh dấu" : "Đã đọc"}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      let defaultDate = new Date(Date.now() + 7 * 60 * 60 * 1000).toISOString().slice(0, 10);
+      try {
+        const res = await fetch("./data/dates.json");
+        if (res.ok) {
+          const dates = await res.json();
+          if (dates.length > 0) defaultDate = dates[0];
+        }
+      } catch {}
+      document.getElementById("date-picker").value = defaultDate;
+      loadByDate(defaultDate);
+    }
+
+    init();
+  </script>
+</body>
+</html>
