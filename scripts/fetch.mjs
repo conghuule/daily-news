@@ -2,11 +2,22 @@ import fs from "fs";
 import path from "path";
 import crypto from "crypto";
 import Parser from "rss-parser";
+import { fetchPreviewImage, findEntryImage } from "./article-image.mjs";
+
+const REQUEST_HEADERS = {
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+};
 
 const parser = new Parser({
   timeout: 10000,
-  headers: {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  headers: REQUEST_HEADERS,
+  customFields: {
+    item: [
+      ["media:content", "mediaContent", { keepArray: true }],
+      ["media:thumbnail", "mediaThumbnail", { keepArray: true }],
+      ["description", "rawDescription"],
+      ["content:encoded", "encodedContent"]
+    ]
   }
 });
 
@@ -119,6 +130,7 @@ async function fetchRegion(feeds, region) {
         title: stripHtml(entry.title),
         rawDesc: stripHtml(entry.contentSnippet || entry.content || ""),
         url,
+        image: findEntryImage(entry),
         pubTime: pubDate.getTime(),
         time: pubDate.toLocaleTimeString("vi-VN", {
           hour: "2-digit",
@@ -197,10 +209,12 @@ function toArticle(a, ai) {
     source: a.source,
     time: a.time,
     title: a.title,
+    ...(ai?.titleVi ? { titleVi: ai.titleVi } : {}),
     topic: ai?.topic || OTHER_TOPIC,
     ...(a.score ? { score: a.score } : {}),
     summary: ai?.bullets || [desc || "Xem chi tiết tại bài gốc."],
-    url: a.url
+    url: a.url,
+    image: a.image
   };
 }
 
@@ -208,23 +222,27 @@ function toArticle(a, ai) {
 async function summarizeBatch(articles) {
   if (!GEMINI_API_KEY) return articles.map(a => toArticle(a));
 
-  const topics = TOPICS[articles[0].region];
+  const { region } = articles[0];
+  const topics = TOPICS[region];
+  const needsTranslation = region !== "vn";
   const payload = articles.map((a, idx) => ({ idx, title: a.title, desc: a.rawDesc.slice(0, 300) }));
   const prompt = `Với mỗi bài báo sau:
 - bullets: tóm tắt thành đúng 2 ý chính cực ngắn gọn bằng tiếng Việt, chỉ dùng thông tin có trong dữ liệu, giữ số liệu quan trọng nếu có.
-- topic: chọn đúng 1 chủ đề phù hợp nhất trong danh sách: ${topics.join(", ")}.
+- topic: chọn đúng 1 chủ đề phù hợp nhất trong danh sách: ${topics.join(", ")}.${needsTranslation ? `
+- titleVi: dịch tiêu đề sang tiếng Việt tự nhiên như báo Việt Nam, giữ nguyên tên riêng, không thêm thông tin.` : ""}
 Trả về đủ ${articles.length} bài, giữ nguyên idx.
 Dữ liệu: ${JSON.stringify(payload)}`;
   const schema = listSchema({
     idx: { type: "INTEGER" },
     topic: { type: "STRING", enum: topics },
+    ...(needsTranslation ? { titleVi: { type: "STRING" } } : {}),
     bullets: { type: "ARRAY", items: { type: "STRING" } }
   });
 
   try {
     const parsed = await callGemini(
       "Tóm tắt", prompt, schema,
-      p => p.bullets?.length && topics.includes(p.topic),
+      p => p.bullets?.length && topics.includes(p.topic) && (!needsTranslation || p.titleVi),
       articles.length
     );
     return articles.map((a, idx) => toArticle(a, parsed.find(p => p.idx === idx)));
@@ -270,7 +288,15 @@ Dữ liệu: ${JSON.stringify(payload)}`;
   }
 }
 
-async function processAll(list) {
+// RSS của vài báo không có ảnh, lấy ảnh đại diện từ trang bài viết
+async function addMissingImages(list) {
+  return Promise.all(
+    list.map(async a => (a.image ? a : { ...a, image: await fetchPreviewImage(a.url, REQUEST_HEADERS) }))
+  );
+}
+
+async function processAll(articles) {
+  const list = await addMissingImages(articles);
   const result = [];
   const batchSize = 10;
   for (let i = 0; i < list.length; i += batchSize) {

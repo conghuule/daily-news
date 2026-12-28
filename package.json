@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "fetch": "node scripts/fetch.mjs"
+    "fetch": "node scripts/fetch.mjs",
+    "test": "node --test scripts/article-image.test.mjs"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"

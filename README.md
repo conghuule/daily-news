@@ -15,3 +15,9 @@
 - **Việt Nam / Thế giới:** mỗi mục 50 tin mới nhất, lọc được theo chủ đề.
 - **Công nghệ:** AI chấm điểm các bài công nghệ quốc tế trong 24h, giữ bài từ 6/10 điểm trở lên, điểm cao xếp trước.
 - Nguồn báo, chủ đề, ngưỡng điểm và danh sách model Gemini chỉnh ở đầu file `scripts/fetch.mjs`.
+- Tiêu đề tin quốc tế được dịch sang tiếng Việt; ảnh lấy từ RSS hoặc trang bài viết.
+
+## Giao diện
+- `index.html` (khung trang), `assets/styles.css`, `assets/app.js`. Khi sửa CSS/JS, tăng số `?v=` trong `index.html` để trình duyệt tải bản mới.
+- Vuốt một tin sang trái để đánh dấu đã đọc. Mặt trời ở đầu trang mọc dần theo số tin đã đọc.
+- Chạy test: `npm test`
